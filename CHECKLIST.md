@@ -38,3 +38,5 @@
 - [x] Preserve root-based static GitHub Pages compatibility; compiled browser JavaScript remains in the published tree.
 - [ ] Verify latest Pages deployment succeeds after this commit.
 - [ ] Verify published site visually on mobile and desktop.
+
+- [x] Footer has one visible Customer Service launcher; the opened panel identifies the team without repeating the launcher title.
