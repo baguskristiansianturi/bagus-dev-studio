@@ -8,6 +8,8 @@
 - [ ] Add a real destination catalogue target before changing “Lihat Semua” from its current contact fallback.
 - [ ] Add a real activities catalogue target when available.
 
+- [x] Three-step booking guide placed after Instagram and before closing CTA.
+
 ## Copy
 - [x] Hero short description is concise.
 - [x] Supporting descriptions revised to a maximum of 80 characters.
