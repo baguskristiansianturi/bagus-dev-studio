@@ -4,7 +4,7 @@ Website statis satu halaman untuk memperkenalkan private tour Bali bersama supir
 
 ## Struktur saat ini
 - `index.html`: struktur semantik dan konten satu halaman.
-- `assets/css/site.css`: seluruh styling responsif.
+- `assets/css/site.css`: seluruh styling responsif, termasuk ajakan customer care di area footer.
 - `src/site.ts`: sumber TypeScript untuk interaksi browser.
 - `assets/js/site.js`: JavaScript hasil kompilasi TypeScript yang langsung dijalankan GitHub Pages.
 - `package.json` dan `tsconfig.json`: toolchain dan aturan kompilasi ketat.
