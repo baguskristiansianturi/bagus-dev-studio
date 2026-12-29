@@ -1,26 +1,58 @@
-(()=>{
-const menuButton=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');
-if(menuButton&&nav){
- menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
- nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+const menuButton = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".main-nav");
+if (menuButton && nav) {
+    menuButton.addEventListener("click", () => {
+        const isOpen = nav.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+    nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            nav.classList.remove("open");
+            menuButton.setAttribute("aria-expanded", "false");
+        });
+    });
 }
-const track=document.querySelector('#fleet-track'),cards=track?[...track.querySelectorAll('.fleet-card')]:[];
-const prev=document.querySelector('[data-fleet-prev]'),next=document.querySelector('[data-fleet-next]');
-const dots=[...document.querySelectorAll('.fleet-dots i')];
-const updateDots=()=>{
- if(!track||!cards.length)return;
- const center=track.scrollLeft+track.clientWidth/2;
- let active=0,best=Infinity;
- cards.forEach((card,index)=>{const distance=Math.abs(card.offsetLeft+card.offsetWidth/2-center);if(distance<best){best=distance;active=index;}});
- dots.forEach((dot,index)=>dot.classList.toggle('active',index===active));
-};
-const move=direction=>{
- if(!track||!cards.length)return;
- const mobile=window.matchMedia('(max-width:680px)').matches;
- if(mobile){const card=cards[0];const gap=parseFloat(getComputedStyle(track).gap)||12;const step=card.getBoundingClientRect().width+gap;track.scrollBy({left:direction*step,behavior:'smooth'});}
- else track.scrollBy({left:direction*(cards[0].getBoundingClientRect().width+15),behavior:'smooth'});
-};
-prev?.addEventListener('click',()=>move(-1));next?.addEventListener('click',()=>move(1));
-track?.addEventListener('scroll',()=>window.requestAnimationFrame(updateDots),{passive:true});
-window.addEventListener('resize',updateDots);updateDots();
-})();
+const track = document.querySelector("#fleet-track");
+const cards = track ? Array.from(track.querySelectorAll(".fleet-card")) : [];
+const previousButton = document.querySelector("[data-fleet-prev]");
+const nextButton = document.querySelector("[data-fleet-next]");
+const dots = Array.from(document.querySelectorAll(".fleet-dots i"));
+function updateDots() {
+    if (!track || cards.length === 0 || dots.length === 0)
+        return;
+    const center = track.scrollLeft + track.clientWidth / 2;
+    let activeIndex = 0;
+    let nearestDistance = Number.POSITIVE_INFINITY;
+    cards.forEach((card, index) => {
+        const distance = Math.abs(card.offsetLeft + card.offsetWidth / 2 - center);
+        if (distance < nearestDistance) {
+            nearestDistance = distance;
+            activeIndex = index;
+        }
+    });
+    dots.forEach((dot, index) => {
+        dot.classList.toggle("active", index === activeIndex);
+    });
+}
+function moveFleet(direction) {
+    if (!track || cards.length === 0)
+        return;
+    const isMobile = window.matchMedia("(max-width: 680px)").matches;
+    const firstCard = cards[0];
+    if (!firstCard)
+        return;
+    const gap = isMobile
+        ? Number.parseFloat(window.getComputedStyle(track).gap) || 12
+        : 15;
+    const step = firstCard.getBoundingClientRect().width + gap;
+    track.scrollBy({
+        left: direction * step,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    });
+}
+previousButton?.addEventListener("click", () => moveFleet(-1));
+nextButton?.addEventListener("click", () => moveFleet(1));
+track?.addEventListener("scroll", () => window.requestAnimationFrame(updateDots), { passive: true });
+window.addEventListener("resize", updateDots);
+updateDots();
+export {};

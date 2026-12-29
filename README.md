@@ -1,38 +1,42 @@
 # Bali Driver Muslim — Private Tour Bali Landing Page
 
-Website statis satu halaman yang berfokus memperkenalkan layanan private tour Bali bersama supir Muslim profesional dan mengarahkan calon pelanggan untuk konsultasi perjalanan.
+Website statis satu halaman untuk memperkenalkan private tour Bali bersama supir Muslim profesional.
 
-## Struktur halaman
-1. Header transparan dengan navigasi anchor.
-2. Hero foto Bali, pesan utama private tour dengan supir Muslim, CTA konsultasi, dan empat poin keunggulan.
-3. Tentang Kami dengan komposisi foto editorial.
-4. Pilihan kendaraan pendukung private tour: Innova Reborn, Hiace Commuter, dan Avanza.
-5. Keunggulan layanan dalam bidang navy.
-6. Feed Instagram @bdmtrans (slot siap dihubungkan ke feed asli).
-7. CTA kontak dan footer.
+## Struktur saat ini
+- `index.html`: struktur semantik dan konten satu halaman.
+- `assets/css/site.css`: seluruh styling responsif.
+- `src/site.ts`: sumber TypeScript untuk interaksi browser.
+- `assets/js/site.js`: JavaScript hasil kompilasi TypeScript yang langsung dijalankan GitHub Pages.
+- `package.json` dan `tsconfig.json`: toolchain dan aturan kompilasi ketat.
+- `README.md` dan `CHECKLIST.md`: dokumentasi dan status pekerjaan.
 
-Tidak ada halaman katalog, detail kendaraan, blog, checkout, atau halaman turunan. Seluruh navigasi mengarah ke section pada halaman yang sama.
+Halaman tetap satu halaman. Tidak ada framework UI besar, katalog tambahan, atau backend di tahap ini.
 
-## Arah visual
-- Mengikuti referensi visual yang diberikan: palet navy dan biru muda, header transparan di atas hero, foto Bali lebar, foto Bali sebagai fokus utama tanpa gambar mobil tempelan, panel keunggulan transparan, section foto editorial, kartu armada putih, bidang keunggulan navy, section feed Instagram, CTA foto, dan footer gelap.
-- Menggunakan Manrope untuk heading dan DM Sans untuk teks.
-- Bayangan kartu, gradasi overlay, sudut membulat, dan pemisah section dibuat halus.
-- Responsif untuk desktop dan ponsel; carousel armada dapat digeser di layar kecil.
-- Mobile spacing diperhalus pada header, hero, panel benefit, section tentang, carousel armada, keunggulan 2×2, komitmen layanan, CTA, dan footer; breakpoint khusus layar 370px ke bawah.
-- Hero mobile disesuaikan berdasarkan screenshot perangkat: komposisi latar digeser agar menara pura tidak berada di belakang judul, overlay atas diperkuat untuk kontras, tinggi hero dan jarak teks dipadatkan.
-- Gambar mobil hero dihapus seluruhnya agar foto Bali menjadi fokus utama; ruang hero dan tinggi tampilan mobile disesuaikan kembali.
-- Copywriting seluruh halaman difokuskan pada private tour Bali dengan supir Muslim profesional. Kendaraan diposisikan sebagai pilihan pendukung perjalanan privat, bukan produk utama.
+## Keputusan teknologi
+- **Frontend: TypeScript strict + HTML semantik + CSS modern.** TypeScript memberi pemeriksaan tipe saat development; browser tetap menjalankan JavaScript hasil kompilasi.
+- **Build: TypeScript compiler (tsc).** Toolchain kecil dan langsung, tanpa bundler tambahan karena halaman ini belum membutuhkan bundling atau code splitting.
+- **Backend mendatang: Go (Golang)** untuk API dan layanan server. Frontend akan berkomunikasi melalui HTTPS/JSON.
+- **Kontrak API:** gunakan OpenAPI sebagai kontrak bersama; tipe TypeScript client nantinya dihasilkan dari spesifikasi API, bukan ditulis ulang manual.
+- **Data:** database dipilih saat kebutuhan backend ditetapkan; PostgreSQL merupakan kandidat kuat untuk transaksi dan relasi, bukan bagian dari website statis ini.
 
-## Kontak dan data
-- Email kontak yang tersedia: bdmtransindonesia@gmail.com.
-- Nomor WhatsApp resmi belum diberikan; tombol kontak karena itu tidak menggunakan nomor rekaan dan sementara mengarah ke email.
-- Foto armada dan foto editorial saat ini menggunakan URL gambar eksternal. Perlu diganti dengan aset resmi BDM Trans bila tersedia.
-- Area feed Instagram disiapkan untuk konten asli @bdmtrans; feed otomatis menunggu koneksi dan otorisasi pemilik akun.
+## Perintah pengembangan
+- `npm install`
+- `npm run typecheck` — pemeriksaan tipe tanpa mengubah output.
+- `npm run build` — kompilasi `src/site.ts` ke `assets/js/site.js`.
 
-## Pengembangan
-- HTML, CSS, dan JavaScript statis tanpa framework atau backend.
-- CSS utama berada di assets/css/site.css.
-- Interaksi navigasi dan carousel berada di assets/js/site.js.
-- Perubahan desain harus mempertahankan satu halaman dan tidak menambah route baru.
+File JavaScript hasil kompilasi tetap disimpan di repository agar deployment GitHub Pages berbasis file statis tetap kompatibel. Build harus dijalankan setelah perubahan TypeScript.
 
-Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
+## Keamanan
+Tidak ada bahasa yang membuat aplikasi otomatis kebal bug atau peretasan. Fondasi yang diterapkan/direncanakan:
+- TypeScript strict untuk mengurangi kesalahan tipe pada kode frontend.
+- Tidak menggunakan `eval`, injeksi HTML dinamis, atau dependensi runtime untuk interaksi saat ini.
+- Modul JavaScript dijalankan dengan scope module.
+- Referrer policy `strict-origin-when-cross-origin`.
+- Saat API Go hadir: validasi input server-side, autentikasi dan otorisasi per endpoint, rate limiting, proteksi CSRF sesuai model autentikasi, query parameterized, secret di environment server, TLS, audit log, dan security headers di hosting.
+- Tambahkan linting, unit test, browser test, dependency scanning, dan pemeriksaan deployment sebelum fitur transaksi/login diluncurkan.
+
+## Batasan deployment
+GitHub Pages hanya menyajikan aset statis. Ia tidak menjalankan Go server, menyimpan rahasia server, atau menyediakan database. Backend Go kelak harus di-host sebagai layanan terpisah dan dihubungkan melalui API.
+
+## Kontak
+Email: bdmtransindonesia@gmail.com
