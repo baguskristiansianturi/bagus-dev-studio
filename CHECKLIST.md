@@ -81,3 +81,12 @@
 - [x] Increase mobile fleet title/body copy and supporting page typography to conventional readable sizes.
 - [ ] Verify drag/swipe, autoplay, looping, and typography visually at 320, 360, 390, 768, 1024, 1280, and 1440 CSS pixels.
 - [ ] Verify GitHub Pages deployment and inspect the published page before marking complete.
+
+
+## Benefits section separation — 29 December 2026
+- [x] Remove the four advantages from inside/overlaid on the hero.
+- [x] Place a dedicated four-item benefits section directly after the hero and before About.
+- [x] Use transparent backgrounds and an individual subtle border around each benefit.
+- [x] Keep four columns on desktop and two columns on tablet/mobile, with a narrow-screen adjustment.
+- [ ] Verify spacing and card alignment visually at 320, 360, 390, 768, 1024, and 1440 CSS pixels after Pages deployment.
+- [ ] Verify latest GitHub Pages deployment and published appearance.
