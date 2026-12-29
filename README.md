@@ -1,18 +1,19 @@
-# Bali Driver Muslim — Static Preview
+# Bali Driver Muslim — Landing Page
 
-Single-page static rental-car website preview, built inside Bagus Dev Studio for review before moving to its own project.
+Landing page satu halaman untuk layanan rental mobil Bali Driver Muslim.
 
-## Scope
-- One page only: Bali Driver Muslim car rental in Bali.
-- No tour packages, activity catalogues, CMS, booking backend, or extra product pages.
-- Sections: hero, service assurances, about, vehicle carousel, brand promise, service commitments, testimonial area, WhatsApp contact CTA, and business footer.
-- Responsive layout, navigation menu, vehicle carousel controls, testimonial controls, and hover transitions.
+## Cakupan
+- Rental mobil dengan supir; tidak menambahkan katalog tur atau halaman produk lain.
+- Bagian: navigasi, hero, keunggulan layanan, tentang, pilihan armada, komitmen layanan, nilai pelayanan, CTA WhatsApp, dan footer.
+- Foto editorial menggunakan URL gambar Unsplash yang dapat diganti dengan foto armada/bisnis asli.
+- Ikon antarmuka menggunakan SVG inline; tidak memakai emoji sebagai ikon.
+- Responsif dengan breakpoint khusus 320–360 px, 361–480 px, 481–800 px, 801–1100 px, 1101–1439 px, dan 1440 px ke atas.
+- Navigasi mobile, carousel armada, focus state dasar, dan dukungan reduced-motion.
 
 ## Preview
-GitHub Pages: https://baguskristiansianturi.github.io/bagus-dev-studio/
+https://baguskristiansianturi.github.io/bagus-dev-studio/
 
-## Notes
-- Vehicle and Bali photography currently use remote Unsplash image URLs.
-- Contact actions open WhatsApp with a prefilled message but do not yet target a verified business phone number.
-- Testimonial area is clearly marked as sample content and must be replaced with verified customer reviews before public business use.
-- This is a static presentation build, not a reservation or payment system.
+## Catatan konten sebelum publikasi bisnis
+- Nomor WhatsApp bisnis belum diberikan; tautan saat ini memakai wa.me tanpa nomor tujuan, sehingga perlu diganti dengan nomor resmi.
+- Foto kendaraan Unsplash adalah foto pengganti sementara yang layak untuk layout, bukan dokumentasi unit armada milik bisnis.
+- Ulasan pelanggan tidak ditampilkan agar tidak ada testimoni rekaan. Ganti foto Unsplash dengan dokumentasi asli saat tersedia.
