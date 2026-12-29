@@ -64,3 +64,10 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 - Jarak headline, deskripsi, tombol, dan tiga label keunggulan diatur ulang dengan ritme vertikal yang konsisten.
 - Padding bawah hero ditambah secukupnya agar komposisi tidak terasa terpotong/pendek, tanpa menyisakan ruang kosong berlebihan.
 - Selector khusus hero mobile memastikan aturan final mengungguli aturan responsif lama; stylesheet diberi versi cache baru.
+
+
+## Popular Bali destinations section
+- The former three generic cards are replaced by eight destination cards: Kintamani, Ubud, Lovina, Bedugul, Uluwatu, Nusa Penida, Tanah Lot, and Nusa Dua.
+- Desktop keeps the two-column section composition (copy left, destination cards right) and turns the cards into a horizontally scrollable carousel with previous/next controls.
+- Mobile presents all eight cards in a static two-column by four-row grid; carousel controls are hidden.
+- A compact “Lihat Semua Destinasi” link is shown below the cards and currently routes to the contact section until a full destination catalogue page exists.
