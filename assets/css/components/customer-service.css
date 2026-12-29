@@ -1,39 +1,47 @@
-/* Customer service footer component */
+/* Footer social and customer-service component */
 .social-col{position:relative;min-width:0}
-.social-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;width:100%;gap:16px;min-width:0}
-.social-links{display:flex;align-items:center;justify-self:start;min-width:0;gap:12px}
-.support-footer{position:relative;display:flex;align-items:center;justify-self:end;margin:0}
-.support-panel{position:absolute;right:0;bottom:calc(100% + 12px);width:min(310px,calc(100vw - 36px));padding:0 14px 14px;border:1px solid #dce6ef;border-radius:14px;background:#fff;color:#183754;box-shadow:0 12px 34px #061f3b35;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .18s,transform .18s,visibility .18s}
-.support-footer.is-open .support-panel{opacity:1;visibility:visible;transform:translateY(0)}
-.support-panel-head{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #e8eef4}
-.support-avatar{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#eaf3fa;color:#0b3b66}
-.support-avatar svg{width:19px;height:19px}
-.support-panel-head>div{display:flex;flex:1;flex-direction:column;gap:4px}
-.support-panel-head b{font:800 11px Manrope,sans-serif;color:#0b2c4d}
-.support-panel-head small{display:flex;align-items:center;gap:5px;color:#718196;font-size:9px}
-.support-panel-head small i{width:6px;height:6px;border-radius:50%;background:#36bd83}
-.support-close{width:26px;height:26px;border:0;border-radius:50%;background:#f1f5f8;color:#52687d;font-size:19px;line-height:1;cursor:pointer}
-.support-message{margin:12px 0;padding:11px 12px;border-radius:4px 12px 12px 12px;background:#f1f6fb;color:#183754}
-.support-message-label{font-size:9px;font-weight:800;color:#0b4778}
-.support-message p{font-size:10px;line-height:1.5;margin:5px 0 0}
-.support-contact{display:flex;align-items:center;gap:9px;padding:10px 11px;border:1px solid #dce6ef;border-radius:9px;color:#0b355c}
-.support-contact>svg:first-child{width:18px;height:18px}
-.support-contact span{display:flex;flex:1;flex-direction:column;gap:3px}
-.support-contact b{font-size:10px}
-.support-contact small{font-size:9px;color:#718196}
-.support-contact .support-arrow{width:14px;height:14px}
-.support-launcher-wrap{display:flex;align-items:center;justify-content:flex-end;min-width:max-content}
+.social-actions{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-width:0}
+.social-links{display:flex;align-items:center;gap:10px;min-width:0}
+.social-links a{display:grid;place-items:center;width:27px;height:27px;flex:0 0 27px;border-radius:50%;background:#f1f5fa;color:#0a2b4d}
+.social-links svg{width:14px;height:14px}
+.support-footer{position:relative;display:flex;align-items:center;justify-content:flex-end;flex:0 0 auto;min-width:0}
+.support-launcher-wrap{display:flex;align-items:center;justify-content:flex-end}
 .support-launcher{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:0 13px;border:1px solid #ffffff70;border-radius:20px;background:#ffffff12;color:#fff;font-size:10px;font-weight:700;white-space:nowrap;cursor:pointer}
 .support-launcher svg{width:16px;height:16px;flex:0 0 16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .support-label{display:inline-block;line-height:1;white-space:nowrap}
 .support-launcher .support-x{display:none}
 .support-launcher[aria-expanded="true"] .support-chat-icon{display:none}
 .support-launcher[aria-expanded="true"] .support-x{display:block}
+.support-panel{position:absolute;z-index:5;right:0;bottom:calc(100% + 12px);width:min(310px,calc(100vw - 36px));padding:0 14px 14px;border:1px solid #dce6ef;border-radius:14px;background:#fff;color:#183754;box-shadow:0 12px 34px #061f3b35;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .18s,transform .18s,visibility .18s}
+.support-footer.is-open .support-panel{opacity:1;visibility:visible;transform:translateY(0)}
+.support-panel-head{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #e8eef4}
+.support-avatar{display:grid;place-items:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#eaf3fa;color:#0b3b66}
+.support-avatar svg{width:19px;height:19px}
+.support-panel-head>div{display:flex;flex:1;flex-direction:column;gap:4px;min-width:0}
+.support-panel-head b{font:800 11px Manrope,sans-serif;color:#0b2c4d}
+.support-panel-head small{display:flex;align-items:center;gap:5px;color:#718196;font-size:9px}
+.support-panel-head small i{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#36bd83}
+.support-close{display:grid;place-items:center;width:26px;height:26px;flex:0 0 26px;border:0;border-radius:50%;background:#f1f5f8;color:#52687d;font-size:19px;line-height:1;cursor:pointer}
+.support-message{margin:12px 0;padding:11px 12px;border-radius:4px 12px 12px 12px;background:#f1f6fb;color:#183754}
+.support-message-label{font-size:9px;font-weight:800;color:#0b4778}
+.support-message p{font-size:10px;line-height:1.5;margin:5px 0 0}
+.support-contact{display:flex;align-items:center;gap:9px;padding:10px 11px;border:1px solid #dce6ef;border-radius:9px;color:#0b355c}
+.support-contact>svg:first-child{width:18px;height:18px;flex:0 0 18px}
+.support-contact span{display:flex;flex:1;flex-direction:column;gap:3px;min-width:0}
+.support-contact b{font-size:10px}
+.support-contact small{font-size:9px;color:#718196}
+.support-contact .support-arrow{width:14px;height:14px;flex:0 0 14px}
 @media(max-width:680px){
   .social-col{grid-column:1/-1}
-  .social-actions{grid-template-columns:minmax(0,1fr) auto;gap:10px}
+  .social-actions{gap:12px}
   .social-links{gap:9px}
   .support-launcher{min-height:34px;padding:0 11px;font-size:9px}
   .support-panel{width:min(290px,calc(100vw - 46px))}
+}
+@media(max-width:370px){
+  .social-actions{gap:8px}
+  .social-links{gap:7px}
+  .social-links a{width:25px;height:25px;flex-basis:25px}
+  .support-launcher{gap:6px;min-height:32px;padding:0 9px;font-size:8px}
 }
 @media(prefers-reduced-motion:reduce){.support-panel{transition:none}}
