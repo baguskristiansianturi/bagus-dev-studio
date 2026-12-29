@@ -63,3 +63,12 @@
 - [x] Preserve existing mobile-specific hero sizing and spacing overrides.
 - [ ] Verify visually at 1024, 1280, and 1440 CSS pixels; confirm the CTA, benefit strip, and About boundary are clearly separated.
 - [ ] Verify the updated GitHub Pages deployment and published appearance.
+
+
+## Fleet carousel — 29 December 2026
+- [x] Add Toyota Rush and Mitsubishi Xpander using the matching Bali Trans catalogue image sources.
+- [x] Desktop laptop layout displays four fleet cards; wide desktop (1440px+) displays five; tablet displays three.
+- [x] Mobile layout uses horizontal swipe/scroll snap with one nearly full card and a visible next-card preview; remove arrow controls.
+- [x] Mobile autoplay advances every three seconds, skips while the page is hidden, and respects reduced-motion preference.
+- [ ] Verify interaction and card visibility on 320, 360, 390, 768, 1024, 1280, and 1440 CSS-pixel viewports.
+- [ ] Verify GitHub Pages deployment and published fleet images.
