@@ -103,3 +103,11 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 - Added a dedicated “Liburan di Bali, Semudah 3 Langkah” section directly below the Instagram gallery and before the closing contact CTA.
 - The three steps explain vehicle selection and availability, trip details confirmation, and payment upon arrival in Bali.
 - Uses inline SVG icons, restrained soft-grey section background, white cards, and responsive desktop three-column / mobile stacked layout.
+
+
+## Responsive cascade repair — 29 December 2026
+- Reorganized the stylesheet so component base styles are declared before the responsive breakpoint rules; the previous appended destination/activity styles could override earlier mobile dimensions.
+- Restored explicit destination card heights for tablet, mobile, and narrow mobile widths, and restored two-card activity sizing at mobile breakpoints.
+- Corrected activity carousel arrow direction so previous points left and next points right.
+- Adjusted carousel visibility initialization for browsers without IntersectionObserver and refreshed CSS/JS cache versions.
+- Deployment and live-page verification are pending for this repair commit; do not mark complete until the latest Pages workflow succeeds.
