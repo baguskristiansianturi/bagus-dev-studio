@@ -85,3 +85,15 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 - Destination labels are white text directly over photography, without solid label backgrounds; layered text shadows maintain contrast over bright and dark imagery.
 - Added a dedicated Activities & Experiences section immediately after destinations. It is a full-width horizontal carousel with four visible cards on desktop and two on mobile.
 - Activity carousel advances automatically every 2.5 seconds, includes previous/next controls, pauses briefly after manual interaction and while the page is hidden.
+
+
+## Structural and responsive audit — 29 December 2026
+- Audited the complete page flow from sticky header through footer, including copy length, breakpoint overrides, interaction code, media loading, and contact destinations.
+- Consolidated the mobile stylesheet into one canonical max-540px block and removed accumulated duplicate mobile hero and typography patches. Tablet and desktop rules remain separated by explicit breakpoints.
+- Kept the lightweight custom CSS architecture. Tailwind was not added because this static page has no build pipeline; adding it would increase dependencies without improving the delivered page.
+- Supporting descriptions were shortened to a maximum of 80 characters across hero, intro, value cards, destinations, activities, Instagram, closing CTA, and footer.
+- Hero image is prioritized and compressed to a smaller delivery width; below-the-fold images use lazy loading and asynchronous decoding.
+- Activity carousel uses one timer, pauses while off-screen, while the tab is hidden, and after user interaction; it respects reduced-motion preferences.
+- Removed the unpublished WhatsApp phone placeholder and routed the closing CTA to the known business email. A real WhatsApp number is required before publishing a WhatsApp deep link.
+- Instagram feed remains inactive until an authorized feed URL is supplied; the official profile link remains available.
+- CHECKLIST.md did not exist in this repository at the time of audit; it is added as a separate project checklist.
