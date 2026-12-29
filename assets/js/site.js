@@ -13,7 +13,9 @@ if (menuButton && nav) {
     });
 }
 const track = document.querySelector("#fleet-track");
-const cards = track ? Array.from(track.querySelectorAll(".fleet-card")) : [];
+const cards = track
+    ? Array.from(track.querySelectorAll(".fleet-card"))
+    : [];
 const dots = Array.from(document.querySelectorAll(".fleet-dots i"));
 let activeFleetIndex = 0;
 function nearestCardToStart() {
@@ -53,6 +55,7 @@ function moveFleetForward() {
 track?.addEventListener("scroll", () => window.requestAnimationFrame(updateDots), { passive: true });
 window.addEventListener("resize", updateDots);
 updateDots();
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 if (track && cards.length > 1) {
     window.setInterval(() => {
         if (document.visibilityState === "visible")
