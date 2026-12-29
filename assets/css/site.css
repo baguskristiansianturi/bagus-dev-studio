@@ -11,10 +11,11 @@
 .contact-banner{height:112px;position:relative;overflow:hidden;background:#0a3762;color:#fff}.contact-banner>img{position:absolute;inset:0;height:100%;object-position:center 55%}.contact-shade{position:absolute;inset:0;background:linear-gradient(90deg,#082b4be0,#0a3d6bc9 52%,#0a3157b8)}.contact-inner{height:100%;position:relative;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact-inner h2{font:800 16px Manrope;margin:0 0 5px}.contact-inner p{font-size:11px;color:#e3edf7;margin:0}.contact-inner>a{display:flex;align-items:center;gap:9px;padding:11px 20px;border-radius:25px;background:#13a66a;border:1px solid #ffffff9c;color:#fff;font-size:10px;font-weight:800;white-space:nowrap;box-shadow:0 5px 15px #001c3533}.contact-inner>a svg{width:18px;height:18px}
 
 
-/* Customer service belongs inside the footer social row */
-.social-col{position:relative}
-.social-actions{display:flex;align-items:center;gap:14px}
-.support-footer{position:relative;display:flex;align-items:center}
+/* Customer service stays on the same horizontal line as social icons */
+.social-col{position:relative;min-width:0}
+.social-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;width:100%;gap:12px}
+.social-links{justify-self:start;min-width:0}
+.support-footer{position:relative;display:flex;align-items:center;justify-self:end;margin:0}
 .support-panel{position:absolute;right:0;bottom:calc(100% + 12px);width:min(310px,calc(100vw - 36px));padding:0 14px 14px;border:1px solid #dce6ef;border-radius:14px;background:#fff;color:#183754;box-shadow:0 12px 34px #061f3b35;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .18s,transform .18s,visibility .18s}
 .support-footer.is-open .support-panel{opacity:1;visibility:visible;transform:translateY(0)}
 .support-panel-head{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #e8eef4}
@@ -42,7 +43,7 @@
 .support-launcher[aria-expanded="true"] .support-headset{display:none}
 .support-launcher[aria-expanded="true"] .support-x{display:block}
 .support-launcher:after{content:"Customer Service"}
-@media(max-width:680px){.social-actions{width:100%;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px}.social-links{align-self:center;gap:9px}.support-footer{align-self:center;margin-left:auto}.support-launcher{min-height:31px;padding:0 10px;font-size:8.5px}.support-panel{width:min(290px,calc(100vw - 46px))}}
+@media(max-width:680px){.social-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;width:100%;align-items:center;gap:10px}.social-links{justify-self:start;align-self:center;gap:9px}.support-footer{justify-self:end;align-self:center;margin:0}.support-launcher{min-height:31px;padding:0 10px;font-size:8.5px}.support-panel{width:min(290px,calc(100vw - 46px))}}
 @media(prefers-reduced-motion:reduce){.support-panel{transition:none}}
 .site-footer{background:#061f3b;color:#fff}.footer-grid{display:grid;grid-template-columns:1.2fr .75fr 1.05fr .8fr;gap:35px;padding-block:30px 25px}.brand-light .brand-mark{color:#fff}.brand-light b{color:#fff}.brand-light small{color:#d0dce8}.footer-brand p{font-size:10px;color:#d1dce7;margin:9px 0 0}.footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:9px;border-left:1px solid #ffffff2c;padding-left:24px}.footer-col h3{font:800 11px Manrope;margin:3px 0 3px;color:#fff}.footer-col>a,.footer-col>span{display:flex;align-items:center;gap:7px;font-size:10px;color:#d4dfeb}.footer-col>a svg,.footer-col>span svg{width:13px;height:13px}.social-links{display:flex;gap:12px}.social-links a{width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#f1f5fa;color:#0a2b4d}.social-links svg{width:14px;height:14px}.footer-bottom{border-top:1px solid #ffffff25}.footer-bottom>div{min-height:42px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:9px;color:#b8c8d7}.footer-bottom>div>span:last-child{display:flex;align-items:center;gap:10px}.footer-bottom i{height:11px;width:1px;background:#8197aa}
 @media(max-width:900px){.header-inner{gap:18px}.main-nav{gap:17px}.about-grid{gap:30px}.about-photos{height:175px}.fleet-image{height:115px}.why-grid{grid-template-columns:1.2fr repeat(4,1fr)}.why-intro h2{font-size:16px}.why-item b{font-size:10px}.footer-grid{gap:20px}}
