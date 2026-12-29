@@ -21,52 +21,60 @@ const track: MaybeElement<HTMLElement> = document.querySelector("#fleet-track");
 const cards: HTMLElement[] = track
   ? Array.from(track.querySelectorAll<HTMLElement>(".fleet-card"))
   : [];
-const previousButton: MaybeElement<HTMLButtonElement> = document.querySelector("[data-fleet-prev]");
-const nextButton: MaybeElement<HTMLButtonElement> = document.querySelector("[data-fleet-next]");
 const dots: HTMLElement[] = Array.from(document.querySelectorAll<HTMLElement>(".fleet-dots i"));
+let activeFleetIndex = 0;
 
 function updateDots(): void {
   if (!track || cards.length === 0 || dots.length === 0) return;
 
   const center = track.scrollLeft + track.clientWidth / 2;
-  let activeIndex = 0;
   let nearestDistance = Number.POSITIVE_INFINITY;
 
   cards.forEach((card, index) => {
     const distance = Math.abs(card.offsetLeft + card.offsetWidth / 2 - center);
     if (distance < nearestDistance) {
       nearestDistance = distance;
-      activeIndex = index;
+      activeFleetIndex = index;
     }
   });
 
   dots.forEach((dot, index) => {
-    dot.classList.toggle("active", index === activeIndex);
+    dot.classList.toggle("active", index === activeFleetIndex);
   });
 }
 
-function moveFleet(direction: -1 | 1): void {
-  if (!track || cards.length === 0) return;
+function moveFleetForward(): void {
+  if (!track || cards.length < 2 || !window.matchMedia("(max-width: 680px)").matches) return;
 
-  const isMobile = window.matchMedia("(max-width: 680px)").matches;
-  const firstCard = cards[0];
-  if (!firstCard) return;
+  const nextIndex = (activeFleetIndex + 1) % cards.length;
+  const currentCard = cards[activeFleetIndex];
+  const nextCard = cards[nextIndex];
+  if (!currentCard || !nextCard) return;
 
-  const gap = isMobile
-    ? Number.parseFloat(window.getComputedStyle(track).gap) || 12
-    : 15;
-  const step = firstCard.getBoundingClientRect().width + gap;
+  if (nextIndex === 0) {
+    track.scrollTo({
+      left: 0,
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    });
+    return;
+  }
 
+  const step = nextCard.offsetLeft - currentCard.offsetLeft;
   track.scrollBy({
-    left: direction * step,
+    left: step,
     behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
   });
 }
 
-previousButton?.addEventListener("click", () => moveFleet(-1));
-nextButton?.addEventListener("click", () => moveFleet(1));
 track?.addEventListener("scroll", () => window.requestAnimationFrame(updateDots), { passive: true });
 window.addEventListener("resize", updateDots);
 updateDots();
+
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+if (track && cards.length > 1 && !reducedMotion.matches) {
+  window.setInterval(() => {
+    if (document.visibilityState === "visible") moveFleetForward();
+  }, 3000);
+}
 
 export {};
