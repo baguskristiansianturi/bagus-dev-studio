@@ -90,3 +90,12 @@
 - [x] Keep four columns on desktop and two columns on tablet/mobile, with a narrow-screen adjustment.
 - [ ] Verify spacing and card alignment visually at 320, 360, 390, 768, 1024, and 1440 CSS pixels after Pages deployment.
 - [ ] Verify latest GitHub Pages deployment and published appearance.
+
+
+## Layout/CSS/JS consistency review — 29 December 2026
+- [x] Remove the second repeated four-benefit section to prevent duplicate messaging.
+- [x] Remove its obsolete CSS rules and retarget the About CTA to the fleet section.
+- [x] Keep TypeScript and compiled JavaScript autoplay logic aligned.
+- [x] Disable automatic carousel movement when reduced-motion preference is active.
+- [ ] Re-run quality workflow and Pages deployment for this cleanup commit.
+- [ ] Visually verify published layout on mobile, tablet, laptop, and wide desktop.
