@@ -56,7 +56,7 @@ track?.addEventListener("scroll", () => window.requestAnimationFrame(updateDots)
 window.addEventListener("resize", updateDots);
 updateDots();
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-if (track && cards.length > 1) {
+if (track && cards.length > 1 && !reducedMotion.matches) {
     window.setInterval(() => {
         if (document.visibilityState === "visible")
             moveFleetForward();
