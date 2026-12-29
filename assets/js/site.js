@@ -6,7 +6,7 @@
 
   // Configure these after the official BDM Instagram account is authorized.
   const INSTAGRAM_FEED_URL='';
-  const INSTAGRAM_PROFILE_URL='';
+  const INSTAGRAM_PROFILE_URL='https://www.instagram.com/bdmtrans/';
   const feed=document.querySelector('#instagram-feed');
   const status=document.querySelector('#instagram-status');
   const profileLinks=document.querySelectorAll('[data-instagram-profile]');
