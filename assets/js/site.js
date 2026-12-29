@@ -13,53 +13,47 @@ if (menuButton && nav) {
     });
 }
 const track = document.querySelector("#fleet-track");
-const cards = track
-    ? Array.from(track.querySelectorAll(".fleet-card"))
-    : [];
+const cards = track ? Array.from(track.querySelectorAll(".fleet-card")) : [];
 const dots = Array.from(document.querySelectorAll(".fleet-dots i"));
 let activeFleetIndex = 0;
-function updateDots() {
-    if (!track || cards.length === 0 || dots.length === 0)
-        return;
-    const center = track.scrollLeft + track.clientWidth / 2;
-    let nearestDistance = Number.POSITIVE_INFINITY;
+function nearestCardToStart() {
+    if (!track || cards.length === 0)
+        return 0;
+    const start = track.getBoundingClientRect().left + 12;
+    let nearest = 0;
+    let distance = Number.POSITIVE_INFINITY;
     cards.forEach((card, index) => {
-        const distance = Math.abs(card.offsetLeft + card.offsetWidth / 2 - center);
-        if (distance < nearestDistance) {
-            nearestDistance = distance;
-            activeFleetIndex = index;
+        const current = Math.abs(card.getBoundingClientRect().left - start);
+        if (current < distance) {
+            distance = current;
+            nearest = index;
         }
     });
-    dots.forEach((dot, index) => {
-        dot.classList.toggle("active", index === activeFleetIndex);
-    });
+    return nearest;
+}
+function updateDots() {
+    if (!track || cards.length === 0)
+        return;
+    activeFleetIndex = nearestCardToStart();
+    dots.forEach((dot, index) => dot.classList.toggle("active", index === activeFleetIndex));
 }
 function moveFleetForward() {
-    if (!track || cards.length < 2 || !window.matchMedia("(max-width: 680px)").matches)
+    if (!track || cards.length < 2)
         return;
-    const nextIndex = (activeFleetIndex + 1) % cards.length;
-    const currentCard = cards[activeFleetIndex];
-    const nextCard = cards[nextIndex];
-    if (!currentCard || !nextCard)
-        return;
-    if (nextIndex === 0) {
-        track.scrollTo({
-            left: 0,
-            behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
-        });
+    const nextCard = cards[activeFleetIndex + 1];
+    const maxScroll = track.scrollWidth - track.clientWidth;
+    const target = nextCard ? nextCard.offsetLeft - cards[0].offsetLeft : maxScroll + 1;
+    const behavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+    if (target >= maxScroll - 4) {
+        track.scrollTo({ left: 0, behavior });
         return;
     }
-    const step = nextCard.offsetLeft - currentCard.offsetLeft;
-    track.scrollBy({
-        left: step,
-        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
-    });
+    track.scrollTo({ left: target, behavior });
 }
 track?.addEventListener("scroll", () => window.requestAnimationFrame(updateDots), { passive: true });
 window.addEventListener("resize", updateDots);
 updateDots();
-const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-if (track && cards.length > 1 && !reducedMotion.matches) {
+if (track && cards.length > 1) {
     window.setInterval(() => {
         if (document.visibilityState === "visible")
             moveFleetForward();
