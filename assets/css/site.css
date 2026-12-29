@@ -27,7 +27,7 @@
 /* Balanced mobile hero rhythm: readable breathing room without a dead gap. */
 @media(max-width:540px){
   .hero .hero-inner{padding-top:82px;padding-bottom:46px}
-  .hero .hero-inner .hero-copy .hero h1{margin-top:21px;margin-bottom:17px}
+  .hero .hero-inner .hero-copy h1{margin-top:21px;margin-bottom:17px}
   .hero .hero-inner .hero-copy>p{line-height:1.68}
   .hero .hero-inner .hero-copy .hero-actions{margin-top:25px;gap:10px}
   .hero .hero-inner .hero-copy .hero-points{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:8px;margin-top:28px;width:100%}
