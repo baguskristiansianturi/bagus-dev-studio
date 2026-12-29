@@ -78,3 +78,10 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 - Desktop no longer uses a carousel. The right-hand side is a four-card bento composition: one large Kintamani card and three compact cards for Ubud, Lovina, and Bedugul. The left-hand editorial copy remains in place.
 - Mobile displays all eight destinations in a two-column, four-row grid.
 - A small “Lihat Semua” link appears below the cards.
+
+
+## Destination cards and Activities & Experiences
+- Destination cards have slightly increased height on desktop and mobile for stronger image presence.
+- Destination labels are white text directly over photography, without solid label backgrounds; layered text shadows maintain contrast over bright and dark imagery.
+- Added a dedicated Activities & Experiences section immediately after destinations. It is a full-width horizontal carousel with four visible cards on desktop and two on mobile.
+- Activity carousel advances automatically every 2.5 seconds, includes previous/next controls, pauses briefly after manual interaction and while the page is hidden.
