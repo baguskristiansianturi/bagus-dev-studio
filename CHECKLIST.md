@@ -22,7 +22,8 @@
 - [x] Fleet cards horizontally scroll on narrow screens.
 - [x] Previous/next controls move fleet carousel.
 - [x] Reduced-motion preference respected.
-- [ ] Verify at 320, 360, 390, 768, 1024, and 1440 CSS pixels.
+- [x] Refine mobile spacing rules for 320–370px and 371–680px layouts; adjust header density, hero vertical rhythm, benefit panel, section spacing, fleet card sizing, 2×2 service benefits, testimonial, CTA, and footer.
+- [ ] Verify at 320, 360, 390, 768, 1024, and 1440 CSS pixels in a rendered browser.
 - [ ] Verify image loading and crop on real devices.
 - [ ] Check keyboard focus and text contrast.
 
@@ -36,7 +37,7 @@
 ## Deployment
 - [x] Confirm latest GitHub Pages workflow succeeds (run 52503882796; build and deploy jobs both success).
 - [x] Verify main-branch source contains the new one-page layout and cache version `bdm-reference-layout-20261229`.
-- [ ] Visually inspect the published page on mobile and desktop; live URL could not be opened by the inspection client.
+- [ ] Visually inspect the published page on mobile and desktop; rendered browser verification remains outstanding.
 
 ## Legacy cleanup
 - [x] Removed previous landing-page markup by replacing `index.html` with the new one-page structure.
