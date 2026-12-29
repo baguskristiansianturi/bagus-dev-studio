@@ -40,3 +40,6 @@
 - [ ] Confirm published HTML/CSS/JS reflects this commit.
 - [ ] Verify the repaired layout visually on real mobile and desktop viewport sizes.
 - [ ] Confirm the three-step guide visual refinement is live after Pages deployment.
+
+- [x] Removed duplicate responsive overrides affecting destination and activity card dimensions; preserved their canonical component sizing.
+- [ ] Verify destination/activity card dimensions and the booking guide visually after Pages deployment.
