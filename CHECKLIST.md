@@ -9,6 +9,7 @@
 - [ ] Add a real activities catalogue target when available.
 
 - [x] Three-step booking guide placed after Instagram and before closing CTA.
+- [x] Refined three-step guide card hierarchy, spacing, SVG icon scale, and mobile layout.
 
 ## Copy
 - [x] Hero short description is concise.
@@ -38,3 +39,4 @@
 - [ ] Confirm latest GitHub Pages workflow is successful.
 - [ ] Confirm published HTML/CSS/JS reflects this commit.
 - [ ] Verify the repaired layout visually on real mobile and desktop viewport sizes.
+- [ ] Confirm the three-step guide visual refinement is live after Pages deployment.
