@@ -53,3 +53,8 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 ## Hero service labels
 - Tiga label ringkas di bawah tombol: Private Trip, Muslim Friendly, dan Family Friendly.
 - Masing-masing memakai ikon SVG dan ditata dalam tiga kolom yang proporsional pada layar mobile.
+
+
+## Hero labels mobile alignment correction
+- Tiga label layanan ditampilkan mendatar dalam satu baris pada mobile: ikon berada tepat di samping teks, dengan jarak rapat dan tiga kolom seimbang.
+- URL stylesheet diberi versi baru agar browser mobile mengambil CSS terbaru dan tidak memakai cache lama.
