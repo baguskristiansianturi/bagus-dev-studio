@@ -16,3 +16,50 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
 .instagram-status{margin:18px 0 0;padding:18px 20px;border:1px dashed #c9d6e1;border-radius:10px;background:#f7fafc;color:#64788b;font-size:12px;line-height:1.7;text-align:center}.instagram-status[hidden]{display:none}.instagram-grid:empty{display:none}
+
+/* Typography refinement: improve reading comfort and footer legibility */
+@media(min-width:821px){
+  .hero-copy>p{font-size:16px}
+  .intro-copy>p{font-size:16px}
+  .promise-list li{font-size:14px}
+  .reason-card h3{font-size:14px}
+  .reason-card p{font-size:12px}
+  .journey-copy p{font-size:15px}
+  .instagram-heading p{font-size:14px}
+  .closing-inner p{font-size:14px}
+  .footer-brand p{font-size:13px}
+  .footer-col h3{font-size:14px}
+  .footer-col>a,.footer-col>span{font-size:13px}
+  .footer-bottom>div{font-size:11px}
+}
+@media(min-width:541px) and (max-width:820px){
+  .hero-copy>p,.intro-copy>p{font-size:15px}
+  .promise-list li{font-size:13px}
+  .reason-card h3{font-size:14px}
+  .reason-card p{font-size:12px}
+  .journey-copy p,.instagram-heading p,.closing-inner p{font-size:14px}
+  .footer-brand p{font-size:12px}
+  .footer-col h3{font-size:14px}
+  .footer-col>a,.footer-col>span{font-size:12px}
+  .footer-bottom>div{font-size:10px}
+}
+@media(max-width:540px){
+  .hero-copy>p,.intro-copy>p{font-size:14px}
+  .promise-list li{font-size:12px}
+  .reason-card h3{font-size:14px}
+  .reason-card p{font-size:12px}
+  .journey-copy p,.instagram-heading p,.closing-inner p{font-size:13px}
+  .footer-brand p{font-size:12px}
+  .footer-col h3{font-size:13px}
+  .footer-col>a,.footer-col>span{font-size:11px}
+  .footer-bottom>div{font-size:9px}
+}
+@media(max-width:360px){
+  .hero-copy>p,.intro-copy>p{font-size:13px}
+  .reason-card h3{font-size:13px}
+  .reason-card p{font-size:11px}
+  .footer-brand p{font-size:11px}
+  .footer-col h3{font-size:12px}
+  .footer-col>a,.footer-col>span{font-size:10px}
+  .footer-bottom>div{font-size:8px}
+}
