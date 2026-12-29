@@ -40,3 +40,5 @@
 - [ ] Verify published site visually on mobile and desktop.
 
 - [x] Footer has one visible Customer Service launcher; the opened panel identifies the team without repeating the launcher title.
+
+- [x] Removed the unpositioned helper text that crowded the social icons; the Customer Service control uses a clean chat icon and a fixed right-aligned launcher.
