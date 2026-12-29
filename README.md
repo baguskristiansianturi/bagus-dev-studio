@@ -58,3 +58,9 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 ## Hero labels mobile alignment correction
 - Tiga label layanan ditampilkan mendatar dalam satu baris pada mobile: ikon berada tepat di samping teks, dengan jarak rapat dan tiga kolom seimbang.
 - URL stylesheet diberi versi baru agar browser mobile mengambil CSS terbaru dan tidak memakai cache lama.
+
+
+## Mobile hero spacing refinement
+- Jarak headline, deskripsi, tombol, dan tiga label keunggulan diatur ulang dengan ritme vertikal yang konsisten.
+- Padding bawah hero ditambah secukupnya agar komposisi tidak terasa terpotong/pendek, tanpa menyisakan ruang kosong berlebihan.
+- Selector khusus hero mobile memastikan aturan final mengungguli aturan responsif lama; stylesheet diberi versi cache baru.
