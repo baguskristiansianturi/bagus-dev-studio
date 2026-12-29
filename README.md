@@ -91,3 +91,11 @@ Email: bdmtransindonesia@gmail.com
 - Fleet carousel autoplay now stays off when the visitor has enabled reduced motion; TypeScript source and compiled JavaScript are kept in sync.
 
 - Verification follow-up: the cleanup commit passed dependency audit, TypeScript type-check, TypeScript build, and compiled-output parity. GitHub Pages build and deploy jobs also completed successfully. Live responsive visual inspection remains pending because the published URL could not be opened by the available browser/network inspection path.
+
+
+## Benefits and About section spacing correction — 29 December 2026
+- Benefits section remains transparent; each of the four individual benefit cards also has a transparent fill and its own subtle border.
+- The About section now uses a solid white background, with its previous curved pseudo-element removed to avoid a layered/overlapping transition.
+- Added deliberate vertical breathing room between hero, benefits cards, and About copy; responsive spacing is tuned separately for desktop, tablet, and mobile.
+- Bumped the stylesheet cache version so published browsers request the corrected CSS instead of retaining a cached stylesheet.
+- CSS/HTML source and compiled JavaScript were reviewed; JavaScript behavior was not changed.
