@@ -1,0 +1,39 @@
+# BDM Trans One-page Landing — Engineering Checklist
+
+## Scope and content
+- [x] One static HTML page; navigation uses in-page anchors.
+- [x] Private Tour Bali with professional Muslim driver is the primary positioning.
+- [x] Vehicle cards remain supporting information, not separate service pages.
+- [x] Instagram feed area reserved for the real authorized @bdmtrans feed.
+- [x] Customer-service control is integrated inside the footer social row; social icons stay on the left; on mobile the customer-service button is placed on a separate line directly underneath, aligned to the right. Its compact panel opens upward within the footer.
+- [x] Removed obsolete testimonial/commitment styling from the active stylesheet.
+
+## Frontend foundation
+- [x] Semantic HTML, responsive CSS, and small native browser interactions.
+- [x] TypeScript strict configuration introduced for browser interaction source.
+- [x] Compiled JavaScript retained for direct static GitHub Pages hosting.
+- [x] No UI framework or unnecessary runtime dependency.
+- [ ] Confirm the new GitHub Actions quality workflow passes dependency audit, TypeScript checks, and compiled-output consistency.
+- [ ] Add ESLint/format checks after the initial toolchain is installed and verified.
+- [ ] Add Vitest unit tests and Playwright browser tests before interactive features expand.
+- [ ] Verify layout at 320, 360, 390, 768, 1024, and 1440 CSS pixels.
+
+## Backend readiness — future Go service
+- [x] Direction selected: Go backend, frontend TypeScript.
+- [x] API contract direction selected: OpenAPI with generated TypeScript client.
+- [ ] Define API boundaries and authentication model before implementing backend.
+- [ ] Add server-side validation, authorization, rate limiting, secure session/token handling, audit logging, and parameterized database access.
+- [ ] Configure TLS, security headers, secret management, backups, and monitoring at backend hosting layer.
+- [ ] Select PostgreSQL hosting and migration strategy when backend scope is approved.
+
+## Security and quality
+- [x] No dynamic HTML injection or eval in current browser interaction code.
+- [x] Referrer policy set to strict-origin-when-cross-origin.
+- [ ] Add Content Security Policy and other response security headers at hosting layer after approved external asset origins are inventoried.
+- [ ] Add automated dependency and vulnerability scanning.
+- [ ] Verify keyboard navigation, focus visibility, contrast, and reduced-motion behavior.
+
+## Deployment
+- [x] Preserve root-based static GitHub Pages compatibility; compiled browser JavaScript remains in the published tree.
+- [ ] Verify latest Pages deployment succeeds after this commit.
+- [ ] Verify published site visually on mobile and desktop.
