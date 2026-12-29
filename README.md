@@ -4,9 +4,11 @@ Website statis satu halaman untuk memperkenalkan private tour Bali bersama supir
 
 ## Struktur saat ini
 - `index.html`: struktur semantik dan konten satu halaman.
-- `assets/css/site.css`: seluruh styling responsif, termasuk tombol customer service yang menyatu dengan baris ikon sosial di footer.
-- `src/site.ts`: sumber TypeScript untuk interaksi browser, termasuk panel customer service di footer.
-- `assets/js/site.js`: JavaScript hasil kompilasi TypeScript yang langsung dijalankan GitHub Pages.
+- `assets/css/site.css`: styling global dan layout halaman.
+- `assets/css/components/customer-service.css`: styling mandiri untuk baris sosial media, tombol Customer Service, dan panel footer.
+- `src/site.ts`: interaksi navigasi dan carousel armada.
+- `src/customer-service.ts`: sumber TypeScript khusus interaksi panel Customer Service.
+- `assets/js/site.js` dan `assets/js/customer-service.js`: JavaScript hasil kompilasi TypeScript untuk GitHub Pages.
 - `package.json` dan `tsconfig.json`: toolchain dan aturan kompilasi ketat.
 - `README.md` dan `CHECKLIST.md`: dokumentasi dan status pekerjaan.
 

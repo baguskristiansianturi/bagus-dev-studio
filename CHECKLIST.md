@@ -5,7 +5,8 @@
 - [x] Private Tour Bali with professional Muslim driver is the primary positioning.
 - [x] Vehicle cards remain supporting information, not separate service pages.
 - [x] Instagram feed area reserved for the real authorized @bdmtrans feed.
-- [x] Customer-service control is integrated inside the footer social row; social icons stay on the left and the customer-service button stays on the same horizontal row, aligned to the right on mobile and desktop. Its compact panel opens upward within the footer.
+- [x] Customer Service is isolated in its own CSS component and TypeScript module; no component-specific rules or handlers are appended to the global stylesheet or site interaction module.
+- [x] Footer social row uses a full-width mobile row so social icons remain left and the visible Customer Service button has room to align right on the same line. Its compact panel opens upward within the footer.
 - [x] Removed obsolete testimonial/commitment styling from the active stylesheet.
 
 ## Frontend foundation
