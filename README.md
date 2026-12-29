@@ -5,9 +5,9 @@ Website statis satu halaman untuk memperkenalkan private tour Bali bersama supir
 ## Struktur saat ini
 - `index.html`: struktur semantik dan konten satu halaman.
 - `assets/css/site.css`: styling global dan layout halaman.
-- `assets/css/components/customer-service.css`: styling mandiri untuk baris sosial media, tombol Customer Service, dan panel footer.
+- `assets/css/components/customer-service.css`: satu-satunya tempat styling baris sosial media, tombol Customer Service, dan panel footer; layout footer umum tetap di stylesheet utama.
 - `src/site.ts`: interaksi navigasi dan carousel armada.
-- `src/customer-service.ts`: sumber TypeScript khusus interaksi panel Customer Service.
+- `src/customer-service.ts`: satu sumber interaksi TypeScript untuk membuka/menutup panel Customer Service.
 - `assets/js/site.js` dan `assets/js/customer-service.js`: JavaScript hasil kompilasi TypeScript untuk GitHub Pages.
 - `package.json` dan `tsconfig.json`: toolchain dan aturan kompilasi ketat.
 - `README.md` dan `CHECKLIST.md`: dokumentasi dan status pekerjaan.
@@ -46,3 +46,9 @@ Email: bdmtransindonesia@gmail.com
 
 ## Catatan penyempurnaan tampilan
 - 29 Desember 2026: jarak dan susunan responsif section Tentang Kami serta Keunggulan Layanan diperbaiki. Pada tablet/mobile, Tentang Kami disusun vertikal dengan jarak konten-foto yang lebih lega; empat keunggulan ditata menjadi grid dua kolom dengan padding dan tinggi kartu yang konsisten. Pada desktop, padding dan jarak grid dibuat fluid. Verifikasi visual hasil GitHub Pages masih perlu dilakukan setelah deployment.
+
+
+## Footer cleanup — 29 December 2026
+- Styling sosial media dan Customer Service dipusatkan di `assets/css/components/customer-service.css`; aturan sosial yang sebelumnya tersebar di stylesheet utama dihapus.
+- Layout sosial dan tombol Customer Service menggunakan satu baris flex yang konsisten, termasuk breakpoint mobile kecil.
+- Interaksi Customer Service tetap satu modul TypeScript dan satu output JavaScript terkompilasi; tidak ada handler duplikat.
