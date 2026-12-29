@@ -19,6 +19,7 @@ Tidak ada halaman katalog, detail kendaraan, blog, checkout, atau halaman turuna
 - Bayangan kartu, gradasi overlay, sudut membulat, dan pemisah section dibuat halus.
 - Responsif untuk desktop dan ponsel; carousel armada dapat digeser di layar kecil.
 - Mobile spacing diperhalus pada header, hero, panel benefit, section tentang, carousel armada, keunggulan 2×2, komitmen layanan, CTA, dan footer; breakpoint khusus layar 370px ke bawah.
+- Hero mobile disesuaikan berdasarkan screenshot perangkat: komposisi latar digeser agar menara pura tidak berada di belakang judul, overlay atas diperkuat untuk kontras, tinggi hero dan jarak teks dipadatkan, serta visual mobil diperkecil dan tepinya dilembutkan.
 
 ## Kontak dan data
 - Email kontak yang tersedia: bdmtransindonesia@gmail.com.
