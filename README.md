@@ -48,3 +48,8 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 ## Hero mobile refinement
 - Deskripsi hero dipersingkat menjadi satu kalimat yang langsung menjelaskan manfaat layanan.
 - Pada layar mobile, tinggi hero mengikuti isi (bukan tinggi tetap), jarak atas dan ukuran heading dirapikan, tombol dibuat lebih ringkas, dan poin keunggulan diletakkan dalam alur konten agar tidak terpisah jauh di bawah.
+
+
+## Hero service labels
+- Tiga label ringkas di bawah tombol: Private Trip, Muslim Friendly, dan Family Friendly.
+- Masing-masing memakai ikon SVG dan ditata dalam tiga kolom yang proporsional pada layar mobile.
