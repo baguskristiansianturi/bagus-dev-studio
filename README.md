@@ -82,3 +82,10 @@ Email: bdmtransindonesia@gmail.com
 - The benefits section and each of its four cards use transparent backgrounds; each card has its own subtle border and rounded corners.
 - Desktop uses a four-card row; tablet and mobile use a balanced two-column layout with compact-screen spacing.
 - The hero now contains only the destination-led message and primary contact action.
+
+
+## Layout cleanup and script accessibility — 29 December 2026
+- Removed the later dark "why" band because it repeated the same four benefits already presented in the dedicated section directly below the hero.
+- Updated the About CTA to point to the fleet section rather than the removed duplicate section.
+- Removed the unused duplicate-band CSS rules from the main stylesheet.
+- Fleet carousel autoplay now stays off when the visitor has enabled reduced motion; TypeScript source and compiled JavaScript are kept in sync.
