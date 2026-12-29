@@ -99,3 +99,13 @@
 - [x] Disable automatic carousel movement when reduced-motion preference is active.
 - [x] Re-run quality workflow for this cleanup commit (dependency audit, type-check, build, compiled JS parity all passed).\n- [x] GitHub Pages build and deploy workflow completed successfully for this cleanup commit.
 - [ ] Visually verify published layout on mobile, tablet, laptop, and wide desktop (not yet confirmed; browser/network inspection could not open the published URL).
+
+
+## Benefits transparency and section rhythm — 29 December 2026
+- [x] Four benefits cards use transparent backgrounds with individual subtle borders.
+- [x] Benefits section itself remains transparent.
+- [x] About section uses solid white (`#fff`), not the previous tinted surface.
+- [x] Removed the decorative curved pseudo-element that visually blurred the section boundary.
+- [x] Defined responsive top/bottom spacing for benefits and About at desktop, tablet, mobile, and narrow mobile widths.
+- [x] Updated CSS cache version in HTML so browsers fetch the corrected stylesheet.
+- [ ] Verify the published appearance at 320, 360, 390, 768, 1024, and 1440 CSS-pixel widths.
