@@ -22,6 +22,10 @@
 - [x] Activities carousel: four visible cards desktop, two mobile.
 - [x] Consolidated mobile CSS into one canonical breakpoint block.
 - [ ] Visual device verification at 320, 360, 390, 768, 1024, and 1440 CSS pixels.
+- [x] Reordered component CSS before responsive breakpoints to prevent late desktop rules overriding mobile sizing.
+- [x] Restored mobile destination and activity card dimensions after breakpoint cascade audit.
+- [x] Corrected activity carousel previous/next arrow direction.
+- [x] Refreshed CSS and JS cache versions after repair.
 
 ## Performance and accessibility
 - [x] Hero image prioritized and delivery width reduced.
@@ -33,3 +37,4 @@
 ## Deployment
 - [ ] Confirm latest GitHub Pages workflow is successful.
 - [ ] Confirm published HTML/CSS/JS reflects this commit.
+- [ ] Verify the repaired layout visually on real mobile and desktop viewport sizes.
