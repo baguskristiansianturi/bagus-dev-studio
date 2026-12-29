@@ -75,3 +75,10 @@ Email: bdmtransindonesia@gmail.com
 - The carousel advances one card every three seconds on desktop, tablet, and mobile, wraps to the beginning, and supports pointer/touch scrolling.
 - Restored readable mobile type hierarchy: fleet title 16px, fleet supporting text 13px, body copy generally 13–15px, and navigation/footer labels generally 11–14px.
 - Reduced-motion preference changes the carousel movement to non-animated scrolling.
+
+
+## Benefits section placement — 29 December 2026
+- Moved the four service advantages out of the hero into a dedicated section immediately after the hero and before About.
+- The benefits section and each of its four cards use transparent backgrounds; each card has its own subtle border and rounded corners.
+- Desktop uses a four-card row; tablet and mobile use a balanced two-column layout with compact-screen spacing.
+- The hero now contains only the destination-led message and primary contact action.
