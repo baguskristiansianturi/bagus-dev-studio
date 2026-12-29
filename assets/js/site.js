@@ -77,5 +77,4 @@ document.addEventListener("keydown", (event) => {
     if (event.key === "Escape")
         setSupportOpen(false);
 });
-
 export {};
