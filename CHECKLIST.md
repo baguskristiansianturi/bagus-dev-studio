@@ -9,6 +9,12 @@
 - [x] Footer social row uses a full-width mobile row so social icons remain left and the visible Customer Service button has room to align right on the same line. Its compact panel opens upward within the footer.
 - [x] Removed obsolete testimonial/commitment styling from the active stylesheet.
 
+## Responsive layout refinement — 29 December 2026
+- [x] About section uses a single-column tablet/mobile flow with larger, consistent vertical spacing and a fluid photo composition.
+- [x] Advantages section uses a balanced four-card grid at tablet/mobile widths, with separate intro spacing, minimum card height, internal padding, and readable text line-height.
+- [x] Desktop About and advantages sections use fluid section padding, safe minmax grid tracks, and wider internal spacing to prevent content collisions.
+- [ ] Verify the updated live layout visually at 320, 360, 390, 768, 1024, and 1440 CSS pixels; do not mark complete until browser verification.
+
 ## Frontend foundation
 - [x] Semantic HTML, responsive CSS, and small native browser interactions.
 - [x] TypeScript strict configuration introduced for browser interaction source.
