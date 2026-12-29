@@ -32,3 +32,9 @@ Galeri menggunakan JSON feed Behold untuk memuat postingan akun Instagram resmi 
 - Foto dokumentasi armada/layanan BDM Trans untuk mengganti foto editorial Unsplash.
 
 Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
+
+
+## Instagram gallery copy refinement
+- Heading: “Momen Bersama Pengemudi Muslim Kami”.
+- Supporting copy explains that customer journey moments are shared to BDM Trans Instagram only when the customer gives permission.
+- Gallery remains a photo-card grid intended for real Instagram post images and original post links; no customer photo is published without consent.
