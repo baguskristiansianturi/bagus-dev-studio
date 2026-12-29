@@ -8,13 +8,13 @@ Website statis satu halaman yang berfokus memperkenalkan layanan private tour Ba
 3. Tentang Kami dengan komposisi foto editorial.
 4. Pilihan kendaraan pendukung private tour: Innova Reborn, Hiace Commuter, dan Avanza.
 5. Keunggulan layanan dalam bidang navy.
-6. Pernyataan komitmen pelayanan.
+6. Feed Instagram @bdmtrans (slot siap dihubungkan ke feed asli).
 7. CTA kontak dan footer.
 
 Tidak ada halaman katalog, detail kendaraan, blog, checkout, atau halaman turunan. Seluruh navigasi mengarah ke section pada halaman yang sama.
 
 ## Arah visual
-- Mengikuti referensi visual yang diberikan: palet navy dan biru muda, header transparan di atas hero, foto Bali lebar, foto Bali sebagai fokus utama tanpa gambar mobil tempelan, panel keunggulan transparan, section foto editorial, kartu armada putih, bidang keunggulan navy, panel komitmen, CTA foto, dan footer gelap.
+- Mengikuti referensi visual yang diberikan: palet navy dan biru muda, header transparan di atas hero, foto Bali lebar, foto Bali sebagai fokus utama tanpa gambar mobil tempelan, panel keunggulan transparan, section foto editorial, kartu armada putih, bidang keunggulan navy, section feed Instagram, CTA foto, dan footer gelap.
 - Menggunakan Manrope untuk heading dan DM Sans untuk teks.
 - Bayangan kartu, gradasi overlay, sudut membulat, dan pemisah section dibuat halus.
 - Responsif untuk desktop dan ponsel; carousel armada dapat digeser di layar kecil.
@@ -27,7 +27,7 @@ Tidak ada halaman katalog, detail kendaraan, blog, checkout, atau halaman turuna
 - Email kontak yang tersedia: bdmtransindonesia@gmail.com.
 - Nomor WhatsApp resmi belum diberikan; tombol kontak karena itu tidak menggunakan nomor rekaan dan sementara mengarah ke email.
 - Foto armada dan foto editorial saat ini menggunakan URL gambar eksternal. Perlu diganti dengan aset resmi BDM Trans bila tersedia.
-- Bagian komitmen pelayanan bukan testimoni pelanggan; tidak ada nama atau ulasan pelanggan rekaan.
+- Area feed Instagram disiapkan untuk konten asli @bdmtrans; feed otomatis menunggu koneksi dan otorisasi pemilik akun.
 
 ## Pengembangan
 - HTML, CSS, dan JavaScript statis tanpa framework atau backend.
