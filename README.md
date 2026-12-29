@@ -67,3 +67,11 @@ Email: bdmtransindonesia@gmail.com
 - Mobile: horizontal snap carousel with one approximately 88–90% width card and a visible preview of the next card; no arrow controls.
 - Mobile carousel advances one vehicle every three seconds, pauses while the tab is hidden, and respects reduced-motion preferences.
 - Fleet data remains informational; availability and actual unit imagery must be confirmed separately.
+
+
+## Fleet carousel and mobile typography correction — 29 December 2026
+- Fleet cards now use a horizontal overflow carousel at every viewport, including desktop; the desktop layout is no longer a static multi-column grid.
+- Laptop widths show four cards, wide desktop (1440px+) shows five cards, tablet shows a partial multi-card track, and mobile shows one approximately 88% card plus the next-card preview.
+- The carousel advances one card every three seconds on desktop, tablet, and mobile, wraps to the beginning, and supports pointer/touch scrolling.
+- Restored readable mobile type hierarchy: fleet title 16px, fleet supporting text 13px, body copy generally 13–15px, and navigation/footer labels generally 11–14px.
+- Reduced-motion preference changes the carousel movement to non-animated scrolling.
