@@ -84,14 +84,16 @@
   .hero-copy>p{font-size:13px;line-height:1.55;max-width:340px}
   .hero-actions{gap:8px;flex-wrap:wrap;margin-top:17px}
   .hero-actions .button{min-height:42px;padding-inline:11px;font-size:9px;gap:7px}
-  .hero-points{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px;width:100%}
-  .hero-points span{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:7px;min-width:0;font-size:9px;line-height:1.25;white-space:normal}
-  .hero-points svg{width:18px;height:18px;flex:0 0 18px}
+  .hero-points{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:7px;margin-top:18px;width:100%}
+  .hero-points span{display:flex;flex-direction:row;justify-content:flex-start;align-items:center;gap:6px;min-width:0;font-size:9px;line-height:1.2;white-space:nowrap}
+  .hero-points svg{width:17px;height:17px;flex:0 0 17px}
+
 }
 @media(max-width:360px){
   .hero-inner{padding-top:64px;padding-bottom:26px}
   .hero h1{font-size:34px}
   .hero-copy>p{font-size:12px}
-  .hero-points{gap:7px}
-  .hero-points span{font-size:8px}
+  .hero-points{gap:5px}
+  .hero-points span{font-size:8px;gap:4px}
+  .hero-points svg{width:15px;height:15px;flex-basis:15px}
 }
