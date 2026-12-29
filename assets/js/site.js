@@ -44,11 +44,11 @@ function moveFleetForward() {
     const maxScroll = track.scrollWidth - track.clientWidth;
     const target = nextCard ? nextCard.offsetLeft - cards[0].offsetLeft : maxScroll + 1;
     const behavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
-    if (target >= maxScroll - 4) {
+    if (track.scrollLeft >= maxScroll - 4 && target >= maxScroll - 4) {
         track.scrollTo({ left: 0, behavior });
         return;
     }
-    track.scrollTo({ left: target, behavior });
+    track.scrollTo({ left: Math.min(target, maxScroll), behavior });
 }
 track?.addEventListener("scroll", () => window.requestAnimationFrame(updateDots), { passive: true });
 window.addEventListener("resize", updateDots);
