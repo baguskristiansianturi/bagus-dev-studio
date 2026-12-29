@@ -72,3 +72,12 @@
 - [x] Mobile autoplay advances every three seconds, skips while the page is hidden, and respects reduced-motion preference.
 - [ ] Verify interaction and card visibility on 320, 360, 390, 768, 1024, 1280, and 1440 CSS-pixel viewports.
 - [ ] Verify GitHub Pages deployment and published fleet images.
+
+
+## Carousel and mobile typography correction — 29 December 2026
+- [x] Use a horizontal scroll carousel on desktop, tablet, and mobile; never stack the fleet cards into a static grid.
+- [x] Laptop shows four cards; wide desktop (1440px+) shows five; mobile shows one near-full card and a preview of the next.
+- [x] Autoplay advances every three seconds at every viewport and loops to the start.
+- [x] Increase mobile fleet title/body copy and supporting page typography to conventional readable sizes.
+- [ ] Verify drag/swipe, autoplay, looping, and typography visually at 320, 360, 390, 768, 1024, 1280, and 1440 CSS pixels.
+- [ ] Verify GitHub Pages deployment and inspect the published page before marking complete.
