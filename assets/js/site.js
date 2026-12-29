@@ -13,7 +13,9 @@ if (menuButton && nav) {
     });
 }
 const track = document.querySelector("#fleet-track");
-const cards = track ? Array.from(track.querySelectorAll(".fleet-card")) : [];
+const cards = track
+    ? Array.from(track.querySelectorAll(".fleet-card"))
+    : [];
 const previousButton = document.querySelector("[data-fleet-prev]");
 const nextButton = document.querySelector("[data-fleet-next]");
 const dots = Array.from(document.querySelectorAll(".fleet-dots i"));
