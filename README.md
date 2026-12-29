@@ -89,3 +89,5 @@ Email: bdmtransindonesia@gmail.com
 - Updated the About CTA to point to the fleet section rather than the removed duplicate section.
 - Removed the unused duplicate-band CSS rules from the main stylesheet.
 - Fleet carousel autoplay now stays off when the visitor has enabled reduced motion; TypeScript source and compiled JavaScript are kept in sync.
+
+- Verification follow-up: the cleanup commit passed dependency audit, TypeScript type-check, TypeScript build, and compiled-output parity. GitHub Pages build and deploy jobs also completed successfully. Live responsive visual inspection remains pending because the published URL could not be opened by the available browser/network inspection path.
