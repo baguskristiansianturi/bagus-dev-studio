@@ -19,7 +19,8 @@ Tidak ada halaman katalog, detail kendaraan, blog, checkout, atau halaman turuna
 - Bayangan kartu, gradasi overlay, sudut membulat, dan pemisah section dibuat halus.
 - Responsif untuk desktop dan ponsel; carousel armada dapat digeser di layar kecil.
 - Mobile spacing diperhalus pada header, hero, panel benefit, section tentang, carousel armada, keunggulan 2×2, komitmen layanan, CTA, dan footer; breakpoint khusus layar 370px ke bawah.
-- Hero mobile disesuaikan berdasarkan screenshot perangkat: komposisi latar digeser agar menara pura tidak berada di belakang judul, overlay atas diperkuat untuk kontras, tinggi hero dan jarak teks dipadatkan, serta visual mobil diperkecil dan tepinya dilembutkan.
+- Hero mobile disesuaikan berdasarkan screenshot perangkat: komposisi latar digeser agar menara pura tidak berada di belakang judul, overlay atas diperkuat untuk kontras, tinggi hero dan jarak teks dipadatkan.
+- Visual mobil hero kini berupa ilustrasi MPV vektor inline dengan latar transparan, bukan foto JPG persegi; logo menggunakan placeholder monogram BDM yang disiapkan untuk diganti dengan logo resmi. CTA memakai ikon email yang sesuai dengan tujuan mailto, dengan ukuran teks dan jarak ikon diperhalus.
 
 ## Kontak dan data
 - Email kontak yang tersedia: bdmtransindonesia@gmail.com.
