@@ -23,6 +23,7 @@
 - [x] Previous/next controls move fleet carousel.
 - [x] Reduced-motion preference respected.
 - [x] Refine mobile spacing rules for 320–370px and 371–680px layouts; adjust header density, hero vertical rhythm, benefit panel, section spacing, fleet card sizing, 2×2 service benefits, testimonial, CTA, and footer.
+- [x] Apply screenshot-based mobile hero correction: shift temple background away from headline, strengthen top text contrast, reduce hero height and vertical gaps, scale down the car image, and soften its rectangular image edges.
 - [ ] Verify at 320, 360, 390, 768, 1024, and 1440 CSS pixels in a rendered browser.
 - [ ] Verify image loading and crop on real devices.
 - [ ] Check keyboard focus and text contrast.
