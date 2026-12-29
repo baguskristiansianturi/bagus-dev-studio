@@ -71,3 +71,10 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 - Desktop keeps the two-column section composition (copy left, destination cards right) and turns the cards into a horizontally scrollable carousel with previous/next controls.
 - Mobile presents all eight cards in a static two-column by four-row grid; carousel controls are hidden.
 - A compact “Lihat Semua Destinasi” link is shown below the cards and currently routes to the contact section until a full destination catalogue page exists.
+
+
+## Popular Bali destinations — revised layout
+- Destination names are place names only, without the word “Tour”: Kintamani, Ubud, Lovina, Bedugul, Uluwatu, Nusa Penida, Bali Timur, and Nusa Lembongan.
+- Desktop no longer uses a carousel. The right-hand side is a four-card bento composition: one large Kintamani card and three compact cards for Ubud, Lovina, and Bedugul. The left-hand editorial copy remains in place.
+- Mobile displays all eight destinations in a two-column, four-row grid.
+- A small “Lihat Semua” link appears below the cards.
