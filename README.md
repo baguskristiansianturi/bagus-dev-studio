@@ -43,3 +43,8 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 ## Hero simplification
 - Gambar mobil kecil dekoratif di sisi hero dihapus karena tidak menambah informasi dan mengganggu komposisi.
 - Area copy hero diperlebar agar headline, deskripsi, tombol, dan poin layanan menjadi fokus; foto latar utama tetap dipertahankan.
+
+
+## Hero mobile refinement
+- Deskripsi hero dipersingkat menjadi satu kalimat yang langsung menjelaskan manfaat layanan.
+- Pada layar mobile, tinggi hero mengikuti isi (bukan tinggi tetap), jarak atas dan ukuran heading dirapikan, tombol dibuat lebih ringkas, dan poin keunggulan diletakkan dalam alur konten agar tidak terpisah jauh di bawah.
