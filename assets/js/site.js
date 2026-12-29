@@ -4,6 +4,34 @@
   button?.addEventListener('click',()=>{const open=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(open));});
   nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');button?.setAttribute('aria-expanded','false');}));
 
+
+  const activityTrack=document.querySelector('#activity-track');
+  const activityCards=activityTrack?[...activityTrack.querySelectorAll('.activity-card')]:[];
+  const activityPrev=document.querySelector('[data-activity-prev]');
+  const activityNext=document.querySelector('[data-activity-next]');
+  let activityTimer=null,activityPauseUntil=0;
+  const activityStep=()=>{const card=activityCards[0];return card?card.getBoundingClientRect().width+(parseFloat(getComputedStyle(activityTrack).gap)||16):0;};
+  const activityMove=direction=>{
+    if(!activityTrack)return;
+    const max=activityTrack.scrollWidth-activityTrack.clientWidth;
+    if(direction>0&&activityTrack.scrollLeft>=max-4)activityTrack.scrollTo({left:0,behavior:'smooth'});
+    else if(direction<0&&activityTrack.scrollLeft<=4)activityTrack.scrollTo({left:max,behavior:'smooth'});
+    else activityTrack.scrollBy({left:direction*activityStep(),behavior:'smooth'});
+    activityPauseUntil=Date.now()+5500;
+  };
+  activityPrev?.addEventListener('click',()=>activityMove(-1));
+  activityNext?.addEventListener('click',()=>activityMove(1));
+  activityTrack?.addEventListener('pointerdown',()=>{activityPauseUntil=Date.now()+5500;});
+  activityTrack?.addEventListener('focusin',()=>{activityPauseUntil=Date.now()+5500;});
+  if(activityTrack&&activityCards.length>1){
+    activityTimer=window.setInterval(()=>{
+      if(document.hidden||Date.now()<activityPauseUntil)return;
+      const max=activityTrack.scrollWidth-activityTrack.clientWidth;
+      if(activityTrack.scrollLeft>=max-4)activityTrack.scrollTo({left:0,behavior:'smooth'});
+      else activityTrack.scrollBy({left:activityStep(),behavior:'smooth'});
+    },2500);
+  }
+
   // Configure these after the official BDM Instagram account is authorized.
   const INSTAGRAM_FEED_URL='';
   const INSTAGRAM_PROFILE_URL='https://www.instagram.com/bdmtrans/';
