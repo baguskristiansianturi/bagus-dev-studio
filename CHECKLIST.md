@@ -97,5 +97,5 @@
 - [x] Remove its obsolete CSS rules and retarget the About CTA to the fleet section.
 - [x] Keep TypeScript and compiled JavaScript autoplay logic aligned.
 - [x] Disable automatic carousel movement when reduced-motion preference is active.
-- [ ] Re-run quality workflow and Pages deployment for this cleanup commit.
-- [ ] Visually verify published layout on mobile, tablet, laptop, and wide desktop.
+- [x] Re-run quality workflow for this cleanup commit (dependency audit, type-check, build, compiled JS parity all passed).\n- [x] GitHub Pages build and deploy workflow completed successfully for this cleanup commit.
+- [ ] Visually verify published layout on mobile, tablet, laptop, and wide desktop (not yet confirmed; browser/network inspection could not open the published URL).
