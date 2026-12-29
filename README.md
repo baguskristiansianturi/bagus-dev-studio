@@ -118,3 +118,5 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 - Mobile cards retain a compact horizontal information hierarchy with the icon/step number aligned beside each title and description; narrow screens receive dedicated sizing.
 - Existing copy, section position, and booking flow are unchanged.
 - Deployment and live visual verification remain pending until the Pages workflow completes.
+
+- Scope correction: removed duplicate late responsive rules that had unintentionally overridden the destination and activity card heights. Their original component breakpoint rules are now authoritative; no new dimensions were applied to those sections.
