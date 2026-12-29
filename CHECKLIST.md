@@ -34,6 +34,12 @@
 - [ ] Add verified WhatsApp number when supplied.
 
 ## Deployment
-- [ ] Confirm latest GitHub Pages workflow succeeds.
-- [ ] Verify deployed page source and cache version.
-- [ ] Visually inspect published page on mobile and desktop before marking complete.
+- [x] Confirm latest GitHub Pages workflow succeeds (run 52503882796; build and deploy jobs both success).
+- [x] Verify main-branch source contains the new one-page layout and cache version `bdm-reference-layout-20261229`.
+- [ ] Visually inspect the published page on mobile and desktop; live URL could not be opened by the inspection client.
+
+## Legacy cleanup
+- [x] Removed previous landing-page markup by replacing `index.html` with the new one-page structure.
+- [x] Replaced the old stylesheet wholesale; no appended legacy overrides remain in `assets/css/site.css`.
+- [x] Replaced old page interactions with only mobile navigation and the fleet carousel in `assets/js/site.js`.
+- [x] Confirmed the repository tree contains only `index.html`, the single CSS/JS pair, and project documentation; no old page templates or duplicate design assets remain.
