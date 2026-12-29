@@ -43,3 +43,6 @@ GitHub Pages hanya menyajikan aset statis. Ia tidak menjalankan Go server, menyi
 
 ## Kontak
 Email: bdmtransindonesia@gmail.com
+
+## Catatan penyempurnaan tampilan
+- 29 Desember 2026: jarak dan susunan responsif section Tentang Kami serta Keunggulan Layanan diperbaiki. Pada tablet/mobile, Tentang Kami disusun vertikal dengan jarak konten-foto yang lebih lega; empat keunggulan ditata menjadi grid dua kolom dengan padding dan tinggi kartu yang konsisten. Pada desktop, padding dan jarak grid dibuat fluid. Verifikasi visual hasil GitHub Pages masih perlu dilakukan setelah deployment.
