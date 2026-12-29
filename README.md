@@ -2,24 +2,33 @@
 
 Satu halaman landing page rental mobil Bali Driver Muslim.
 
-## Struktur visual
+## Susunan yang dipertahankan
 1. Hero storytelling.
-2. “Apa yang Anda bayar?” — kolase visual dan penjelasan nilai layanan.
+2. Cerita tentang pengalaman perjalanan dan perhatian pada kebutuhan pelanggan.
 3. Empat kartu nilai pelayanan.
-4. Cerita perjalanan dengan tiga kartu visual.
-5. Galeri Instagram enam tile.
-6. CTA penutup dan footer empat kolom.
+4. Cerita menjelajahi Bali.
+5. Galeri Instagram yang dirancang untuk memuat enam postingan terbaru dari akun resmi.
+6. CTA penutup dan footer.
+
+## Copywriting dan SEO
+- Kata kunci utama: **rental mobil Bali dengan supir Muslim**.
+- Kata kunci pendukung digunakan secara alami: sewa mobil Bali dengan supir, private car rental Bali, supir Muslim profesional Bali, dan wisata halal Bali.
+- Copy publik tidak menampilkan istilah strategi seperti “apa yang Anda bayar”; manfaat disampaikan melalui cerita tentang rasa tenang, keramahan, kenyamanan, keselamatan, dan perhatian pada kebutuhan Muslim.
+- Judul halaman, meta description, heading, dan isi halaman diselaraskan dengan maksud pencarian rental mobil Bali.
+
+## Instagram — integrasi otomatis
+Galeri menggunakan JSON feed Behold untuk memuat postingan akun Instagram resmi secara otomatis tanpa menaruh token Instagram di frontend. Akun harus berupa Business atau Creator dan pemilik akun perlu memberi otorisasi. Setelah feed dibuat, isi INSTAGRAM_FEED_URL dan INSTAGRAM_PROFILE_URL di assets/js/site.js. Renderer menampilkan maksimal enam postingan terbaru dan menghubungkan setiap kartu ke permalink asli.
+
+**Belum aktif:** feed URL dan profil resmi belum dikonfigurasi karena akun Instagram resmi belum diberikan/diotorisasi. Galeri tidak menampilkan gambar Unsplash sebagai seolah-olah postingan Instagram.
 
 ## Arah desain
-- Desktop-first composition mengikuti mockup visual kedua, dengan ruang antarseksi yang lapang.
-- Palet navy, putih, dan biru lembut; tipografi Manrope/DM Sans.
-- Ikon SVG inline; cards dan tombol memiliki interaksi hover yang halus.
-- Responsif untuk 320px, mobile, tablet, laptop, desktop, dan layar lebar.
-- Gambar Unsplash adalah gambar editorial sementara, bukan dokumentasi resmi BDM Trans atau feed Instagram aktual.
+- Pertahankan komposisi mockup kedua, palet navy/putih, spacing lapang, dan card layout.
+- Responsif mulai 320px hingga desktop lebar.
+- Ikon SVG inline dan interaksi ringan.
 
-## Data yang perlu diganti sebelum publikasi bisnis final
-- Hubungkan galeri dengan username/feed Instagram resmi BDM Trans.
-- Ganti tautan WhatsApp placeholder dengan nomor resmi.
-- Ganti foto editorial dengan dokumentasi armada dan aktivitas BDM Trans bila tersedia.
+## Data bisnis yang masih perlu dilengkapi
+- Username/URL Instagram resmi dan otorisasi akun.
+- Nomor WhatsApp resmi.
+- Foto dokumentasi armada/layanan BDM Trans untuk mengganti foto editorial Unsplash.
 
 Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
