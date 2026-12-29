@@ -111,3 +111,10 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 - Corrected activity carousel arrow direction so previous points left and next points right.
 - Adjusted carousel visibility initialization for browsers without IntersectionObserver and refreshed CSS/JS cache versions.
 - Deployment and live-page verification are pending for this repair commit; do not mark complete until the latest Pages workflow succeeds.
+
+
+## Three-step booking guide visual refinement — 29 December 2026
+- Refined only the “Liburan di Bali, Semudah 3 Langkah” section: stronger editorial heading, layered soft-grey background, taller white cards, restrained navy/blue top accents, clearer step numbering, larger SVG icon treatment, and more deliberate spacing.
+- Mobile cards retain a compact horizontal information hierarchy with the icon/step number aligned beside each title and description; narrow screens receive dedicated sizing.
+- Existing copy, section position, and booking flow are unchanged.
+- Deployment and live visual verification remain pending until the Pages workflow completes.
