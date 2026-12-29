@@ -1,12 +1,12 @@
-# Bali Driver Muslim — One-page Landing Page
+# Bali Driver Muslim — Private Tour Bali Landing Page
 
-Website statis satu halaman untuk memperkenalkan layanan rental mobil Bali Driver Muslim dan mengarahkan calon pelanggan untuk menghubungi bisnis.
+Website statis satu halaman yang berfokus memperkenalkan layanan private tour Bali bersama supir Muslim profesional dan mengarahkan calon pelanggan untuk konsultasi perjalanan.
 
 ## Struktur halaman
 1. Header transparan dengan navigasi anchor.
-2. Hero foto Bali, headline layanan, CTA, dan empat poin keunggulan.
+2. Hero foto Bali, pesan utama private tour dengan supir Muslim, CTA konsultasi, dan empat poin keunggulan.
 3. Tentang Kami dengan komposisi foto editorial.
-4. Pilihan armada: Innova Reborn, Hiace Commuter, dan Avanza.
+4. Pilihan kendaraan pendukung private tour: Innova Reborn, Hiace Commuter, dan Avanza.
 5. Keunggulan layanan dalam bidang navy.
 6. Pernyataan komitmen pelayanan.
 7. CTA kontak dan footer.
@@ -14,13 +14,14 @@ Website statis satu halaman untuk memperkenalkan layanan rental mobil Bali Drive
 Tidak ada halaman katalog, detail kendaraan, blog, checkout, atau halaman turunan. Seluruh navigasi mengarah ke section pada halaman yang sama.
 
 ## Arah visual
-- Mengikuti referensi visual yang diberikan: palet navy dan biru muda, header transparan di atas hero, foto Bali lebar, mobil di sisi kanan, panel keunggulan transparan, section foto editorial, kartu armada putih, bidang keunggulan navy, panel komitmen, CTA foto, dan footer gelap.
+- Mengikuti referensi visual yang diberikan: palet navy dan biru muda, header transparan di atas hero, foto Bali lebar, foto Bali sebagai fokus utama tanpa gambar mobil tempelan, panel keunggulan transparan, section foto editorial, kartu armada putih, bidang keunggulan navy, panel komitmen, CTA foto, dan footer gelap.
 - Menggunakan Manrope untuk heading dan DM Sans untuk teks.
 - Bayangan kartu, gradasi overlay, sudut membulat, dan pemisah section dibuat halus.
 - Responsif untuk desktop dan ponsel; carousel armada dapat digeser di layar kecil.
 - Mobile spacing diperhalus pada header, hero, panel benefit, section tentang, carousel armada, keunggulan 2×2, komitmen layanan, CTA, dan footer; breakpoint khusus layar 370px ke bawah.
 - Hero mobile disesuaikan berdasarkan screenshot perangkat: komposisi latar digeser agar menara pura tidak berada di belakang judul, overlay atas diperkuat untuk kontras, tinggi hero dan jarak teks dipadatkan.
-- Visual mobil hero kini berupa ilustrasi MPV vektor inline dengan latar transparan, bukan foto JPG persegi; logo menggunakan placeholder monogram BDM yang disiapkan untuk diganti dengan logo resmi. CTA memakai ikon email yang sesuai dengan tujuan mailto, dengan ukuran teks dan jarak ikon diperhalus.
+- Gambar mobil hero dihapus seluruhnya agar foto Bali menjadi fokus utama; ruang hero dan tinggi tampilan mobile disesuaikan kembali.
+- Copywriting seluruh halaman difokuskan pada private tour Bali dengan supir Muslim profesional. Kendaraan diposisikan sebagai pilihan pendukung perjalanan privat, bukan produk utama.
 
 ## Kontak dan data
 - Email kontak yang tersedia: bdmtransindonesia@gmail.com.
