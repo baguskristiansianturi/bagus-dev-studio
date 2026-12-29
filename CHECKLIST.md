@@ -55,3 +55,11 @@
 - [x] Consolidated footer social controls into one flex row with explicit mobile and narrow-mobile sizing.
 - [x] Confirmed Customer Service has one TypeScript source module and one compiled module; no duplicate click handlers were added.
 - [ ] Verify footer visually at 320, 360, 390, 768, 1024, and 1440 CSS pixels after Pages deployment.
+
+
+## Desktop hero-to-About spacing — 29 December 2026
+- [x] Increase desktop hero vertical space so the hero CTA and four-item benefit strip do not collide.
+- [x] Increase hero benefit strip height and provide more top breathing room before About content.
+- [x] Preserve existing mobile-specific hero sizing and spacing overrides.
+- [ ] Verify visually at 1024, 1280, and 1440 CSS pixels; confirm the CTA, benefit strip, and About boundary are clearly separated.
+- [ ] Verify the updated GitHub Pages deployment and published appearance.
