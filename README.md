@@ -59,3 +59,11 @@ Email: bdmtransindonesia@gmail.com
 - Increased the benefit strip height and top spacing of the About section so the hero/About boundary has clearer separation.
 - Mobile hero sizing and mobile-specific spacing remain controlled by the existing 680px and 370px breakpoints.
 - Browser-based visual verification at desktop widths and GitHub Pages deployment verification are still pending.
+
+
+## Fleet carousel refinement — 29 December 2026
+- Reused the same Bali Trans catalogue illustration image sources for Toyota Rush and Mitsubishi Xpander; BDM now displays five vehicle cards without inventing additional models.
+- Desktop: four cards at laptop widths, five cards from 1440px upward; tablet uses three columns.
+- Mobile: horizontal snap carousel with one approximately 88–90% width card and a visible preview of the next card; no arrow controls.
+- Mobile carousel advances one vehicle every three seconds, pauses while the tab is hidden, and respects reduced-motion preferences.
+- Fleet data remains informational; availability and actual unit imagery must be confirmed separately.
