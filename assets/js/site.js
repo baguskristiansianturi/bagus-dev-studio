@@ -7,7 +7,7 @@ if(menuButton&&nav){
 const track=document.querySelector('#activity-track'),cards=track?[...track.querySelectorAll('.activity-card')]:[];
 const previous=document.querySelector('[data-activity-prev]'),next=document.querySelector('[data-activity-next]');
 const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
-let pauseUntil=0,carouselVisible=true;
+let pauseUntil=0,carouselVisible=!('IntersectionObserver'in window);
 const step=()=>{const card=cards[0];return card?card.getBoundingClientRect().width+(parseFloat(getComputedStyle(track).gap)||16):0;};
 const move=direction=>{
  if(!track)return;
