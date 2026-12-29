@@ -1,45 +1,39 @@
-# BDM Trans Landing Page — Audit Checklist
+# BDM Trans One-page Landing — Checklist
 
-## Structure
-- [x] Header, hero, intro, service values, destinations, activities, Instagram, closing CTA, footer follow one continuous page flow.
-- [x] Navigation anchors point to existing sections.
-- [x] Removed fabricated WhatsApp number placeholder; contact uses known business email.
-- [ ] Add official WhatsApp number when supplied.
-- [ ] Add a real destination catalogue target before changing “Lihat Semua” from its current contact fallback.
-- [ ] Add a real activities catalogue target when available.
+## Page scope
+- [x] One static HTML page only.
+- [x] Header navigation uses in-page anchors.
+- [x] No catalogue, vehicle detail, blog, checkout, or extra routes.
+- [x] Sections: hero, about, fleet, service strengths, service commitment, contact CTA, footer.
 
-- [x] Three-step booking guide placed after Instagram and before closing CTA.
-- [x] Refined three-step guide card hierarchy, spacing, SVG icon scale, and mobile layout.
+## Visual reference implementation
+- [x] Transparent header over hero with brand, navigation, CTA, and IDR indicator.
+- [x] Bali landscape hero with text on left and vehicle visual on right.
+- [x] Four translucent service benefit items at hero bottom.
+- [x] Editorial about section with three angled image panels.
+- [x] Three white fleet cards with soft shadows.
+- [x] Navy service-strength band with four icon points.
+- [x] Service commitment panel styled as a customer quote without inventing a customer testimonial.
+- [x] Photo contact banner and dark footer.
+- [x] Navy/blue/white palette, gradients, shadows, rounded corners, and section transitions.
 
-## Copy
-- [x] Hero short description is concise.
-- [x] Supporting descriptions revised to a maximum of 80 characters.
-- [x] Instagram copy explicitly requires customer permission.
-- [ ] Review final brand terminology with business owner.
+## Responsive and interaction
+- [x] Mobile navigation toggle.
+- [x] Fleet cards horizontally scroll on narrow screens.
+- [x] Previous/next controls move fleet carousel.
+- [x] Reduced-motion preference respected.
+- [ ] Verify at 320, 360, 390, 768, 1024, and 1440 CSS pixels.
+- [ ] Verify image loading and crop on real devices.
+- [ ] Check keyboard focus and text contrast.
 
-## Responsive
-- [x] Desktop destination bento: one large card and three smaller cards.
-- [x] Mobile destination grid: two columns, eight cards.
-- [x] Activities carousel: four visible cards desktop, two mobile.
-- [x] Consolidated mobile CSS into one canonical breakpoint block.
-- [ ] Visual device verification at 320, 360, 390, 768, 1024, and 1440 CSS pixels.
-- [x] Reordered component CSS before responsive breakpoints to prevent late desktop rules overriding mobile sizing.
-- [x] Restored mobile destination and activity card dimensions after breakpoint cascade audit.
-- [x] Corrected activity carousel previous/next arrow direction.
-- [x] Refreshed CSS and JS cache versions after repair.
-
-## Performance and accessibility
-- [x] Hero image prioritized and delivery width reduced.
-- [x] Below-the-fold images lazy-loaded and asynchronously decoded.
-- [x] Activity autoplay pauses off-screen, on hidden tabs, after interaction, and respects reduced motion.
-- [ ] Confirm third-party image host reliability and replace with optimized owned assets.
-- [ ] Confirm contrast and keyboard focus visually.
+## Business data integrity
+- [x] Use known contact email only.
+- [x] Do not invent a WhatsApp phone number.
+- [x] Do not fabricate named customer testimonials or ratings.
+- [ ] Replace external editorial and fleet image URLs with approved BDM Trans-owned assets.
+- [ ] Add verified WhatsApp number when supplied.
 
 ## Deployment
-- [ ] Confirm latest GitHub Pages workflow is successful.
-- [ ] Confirm published HTML/CSS/JS reflects this commit.
-- [ ] Verify the repaired layout visually on real mobile and desktop viewport sizes.
-- [ ] Confirm the three-step guide visual refinement is live after Pages deployment.
-
-- [x] Removed duplicate responsive overrides affecting destination and activity card dimensions; preserved their canonical component sizing.
-- [ ] Verify destination/activity card dimensions and the booking guide visually after Pages deployment.
+- [ ] Confirm latest GitHub Pages workflow succeeds.
+- [ ] Verify deployed page source and cache version.
+- [ ] Visually inspect published page on mobile and desktop before marking complete.
