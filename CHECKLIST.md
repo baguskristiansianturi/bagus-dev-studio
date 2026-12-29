@@ -6,7 +6,7 @@
 - [x] Vehicle cards remain supporting information, not separate service pages.
 - [x] Instagram feed area reserved for the real authorized @bdmtrans feed.
 - [x] Customer Service is isolated in its own CSS component and TypeScript module; no component-specific rules or handlers are appended to the global stylesheet or site interaction module.
-- [x] Footer social row uses a full-width mobile row so social icons remain left and the visible Customer Service button has room to align right on the same line. Its compact panel opens upward within the footer.
+- [x] Footer social row uses one flex layout: social icons stay left and the single Customer Service launcher stays right; the compact panel opens upward without overlapping either control.
 - [x] Removed obsolete testimonial/commitment styling from the active stylesheet.
 
 ## Responsive layout refinement — 29 December 2026
@@ -48,3 +48,10 @@
 - [x] Footer has one visible Customer Service launcher; the opened panel identifies the team without repeating the launcher title.
 
 - [x] Removed the unpositioned helper text that crowded the social icons; the Customer Service control uses a clean chat icon and a fixed right-aligned launcher.
+
+
+## Footer cleanup — 29 December 2026
+- [x] Removed duplicated `.social-links` styling from the global stylesheet and centralized social/Customer Service component styling.
+- [x] Consolidated footer social controls into one flex row with explicit mobile and narrow-mobile sizing.
+- [x] Confirmed Customer Service has one TypeScript source module and one compiled module; no duplicate click handlers were added.
+- [ ] Verify footer visually at 320, 360, 390, 768, 1024, and 1440 CSS pixels after Pages deployment.
