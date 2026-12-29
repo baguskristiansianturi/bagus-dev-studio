@@ -38,3 +38,8 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 - Heading: “Momen Bersama Pengemudi Muslim Kami”.
 - Supporting copy explains that customer journey moments are shared to BDM Trans Instagram only when the customer gives permission.
 - Gallery remains a photo-card grid intended for real Instagram post images and original post links; no customer photo is published without consent.
+
+
+## Hero simplification
+- Gambar mobil kecil dekoratif di sisi hero dihapus karena tidak menambah informasi dan mengganggu komposisi.
+- Area copy hero diperlebar agar headline, deskripsi, tombol, dan poin layanan menjadi fokus; foto latar utama tetap dipertahankan.
