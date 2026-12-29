@@ -4,19 +4,6 @@
   button?.addEventListener('click',()=>{const open=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(open));});
   nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');button?.setAttribute('aria-expanded','false');}));
 
-
-  const destinationTrack=document.querySelector('#destination-carousel');
-  const destinationPrev=document.querySelector('[data-destination-prev]');
-  const destinationNext=document.querySelector('[data-destination-next]');
-  const moveDestinations=direction=>{
-    if(!destinationTrack)return;
-    const card=destinationTrack.querySelector('.journey-card');
-    const gap=parseFloat(getComputedStyle(destinationTrack).columnGap)||14;
-    destinationTrack.scrollBy({left:direction*(card?.getBoundingClientRect().width+gap||300),behavior:'smooth'});
-  };
-  destinationPrev?.addEventListener('click',()=>moveDestinations(-1));
-  destinationNext?.addEventListener('click',()=>moveDestinations(1));
-
   // Configure these after the official BDM Instagram account is authorized.
   const INSTAGRAM_FEED_URL='';
   const INSTAGRAM_PROFILE_URL='https://www.instagram.com/bdmtrans/';
