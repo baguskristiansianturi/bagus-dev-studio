@@ -97,3 +97,9 @@ Preview: https://baguskristiansianturi.github.io/bagus-dev-studio/
 - Removed the unpublished WhatsApp phone placeholder and routed the closing CTA to the known business email. A real WhatsApp number is required before publishing a WhatsApp deep link.
 - Instagram feed remains inactive until an authorized feed URL is supplied; the official profile link remains available.
 - CHECKLIST.md did not exist in this repository at the time of audit; it is added as a separate project checklist.
+
+
+## Three-step booking guide
+- Added a dedicated “Liburan di Bali, Semudah 3 Langkah” section directly below the Instagram gallery and before the closing contact CTA.
+- The three steps explain vehicle selection and availability, trip details confirmation, and payment upon arrival in Bali.
+- Uses inline SVG icons, restrained soft-grey section background, white cards, and responsive desktop three-column / mobile stacked layout.
