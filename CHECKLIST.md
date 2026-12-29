@@ -12,7 +12,7 @@
 - [x] TypeScript strict configuration introduced for browser interaction source.
 - [x] Compiled JavaScript retained for direct static GitHub Pages hosting.
 - [x] No UI framework or unnecessary runtime dependency.
-- [ ] Run `npm install`, `npm run typecheck`, and `npm run build` in a Node environment.
+- [ ] Confirm the new GitHub Actions quality workflow passes dependency audit, TypeScript checks, and compiled-output consistency.
 - [ ] Add ESLint/format checks after the initial toolchain is installed and verified.
 - [ ] Add Vitest unit tests and Playwright browser tests before interactive features expand.
 - [ ] Verify layout at 320, 360, 390, 768, 1024, and 1440 CSS pixels.

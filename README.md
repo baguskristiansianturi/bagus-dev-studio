@@ -23,6 +23,7 @@ Halaman tetap satu halaman. Tidak ada framework UI besar, katalog tambahan, atau
 - `npm install`
 - `npm run typecheck` — pemeriksaan tipe tanpa mengubah output.
 - `npm run build` — kompilasi `src/site.ts` ke `assets/js/site.js`.
+- GitHub Actions workflow `.github/workflows/quality.yml` menjalankan audit dependency, type-check, build, dan pemeriksaan agar output hasil kompilasi selalu sinkron.
 
 File JavaScript hasil kompilasi tetap disimpan di repository agar deployment GitHub Pages berbasis file statis tetap kompatibel. Build harus dijalankan setelah perubahan TypeScript.
 
