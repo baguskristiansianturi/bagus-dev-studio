@@ -5,7 +5,7 @@
 - [x] Private Tour Bali with professional Muslim driver is the primary positioning.
 - [x] Vehicle cards remain supporting information, not separate service pages.
 - [x] Instagram feed area reserved for the real authorized @bdmtrans feed.
-- [x] Added an accessible customer-care invitation above the footer with subtle motion, email CTA, and reduced-motion support.
+- [x] Added a fixed floating customer-service launcher at the bottom-right, with an expandable help panel, email contact, keyboard dismissal, and reduced-motion support.
 - [x] Removed obsolete testimonial/commitment styling from the active stylesheet.
 
 ## Frontend foundation
