@@ -52,3 +52,10 @@ Email: bdmtransindonesia@gmail.com
 - Styling sosial media dan Customer Service dipusatkan di `assets/css/components/customer-service.css`; aturan sosial yang sebelumnya tersebar di stylesheet utama dihapus.
 - Layout sosial dan tombol Customer Service menggunakan satu baris flex yang konsisten, termasuk breakpoint mobile kecil.
 - Interaksi Customer Service tetap satu modul TypeScript dan satu output JavaScript terkompilasi; tidak ada handler duplikat.
+
+
+## Desktop hero spacing refinement — 29 December 2026
+- Hero height increased to create a dedicated vertical zone for the hero copy and CTA above the four-item benefit strip; the copy's vertical offset was reduced so the CTA no longer crowds the strip.
+- Increased the benefit strip height and top spacing of the About section so the hero/About boundary has clearer separation.
+- Mobile hero sizing and mobile-specific spacing remain controlled by the existing 680px and 370px breakpoints.
+- Browser-based visual verification at desktop widths and GitHub Pages deployment verification are still pending.
