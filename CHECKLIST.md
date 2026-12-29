@@ -4,7 +4,7 @@
 - [x] One static HTML page only.
 - [x] Header navigation uses in-page anchors.
 - [x] No catalogue, vehicle detail, blog, checkout, or extra routes.
-- [x] Sections: hero, about, fleet, service strengths, service commitment, contact CTA, footer.
+- [x] Sections: hero, about, fleet, service strengths, Instagram feed, contact CTA, footer.
 
 ## Business positioning
 - [x] Hero and primary page copy focus on private tour Bali with a professional Muslim driver.
@@ -18,7 +18,7 @@
 - [x] Editorial about section with three angled image panels.
 - [x] Three white fleet cards with soft shadows.
 - [x] Navy service-strength band with four icon points.
-- [x] Service commitment panel styled as a customer quote without inventing a customer testimonial.
+- [x] Dedicated Instagram feed section replaces the service-commitment panel; profile link points to @bdmtrans.\n- [ ] Connect the Instagram feed provider after owner authorization; the feed container is intentionally empty until a real feed is available.
 - [x] Photo contact banner and dark footer.
 - [x] Navy/blue/white palette, gradients, shadows, rounded corners, and section transitions.
 
